@@ -1,11 +1,11 @@
 {
 const L={ml:'Mercado Livre',sh:'Shopee',az:'Amazon'},C={ml:'#ffe600',sh:'#ff6a45',az:'#ffffff'};
-const U={A:'https://lista.mercadolivre.com.br/casa-moveis-decoracao/cozinha/armazenamento-organizacao/organizadores-cozinha/organizadores-armarios/',T:'https://lista.mercadolivre.com.br/casa-moveis-decoracao/cozinha/armazenamento-organizacao/organizadores-cozinha/organizadores-talheres/',K:'https://lista.mercadolivre.com.br/casa-moveis-decoracao/cozinha/',M:'https://lista.mercadolivre.com.br/mop',ME:'https://lista.mercadolivre.com.br/mop-eletrico-limpeza',P:'https://lista.mercadolivre.com.br/potes-de-vidro-para-temperos',PP:'https://lista.mercadolivre.com.br/porta-potes',CB:'https://lista.mercadolivre.com.br/casa-moveis-decoracao/organizacao-casa/organizadores-roupa/cabideiros/',CS:'https://lista.mercadolivre.com.br/caixa-organizadora-sapatos',CG:'https://lista.mercadolivre.com.br/caixas-organizadoras-para-guarda-roupa',CX:'https://lista.mercadolivre.com.br/caixa-organizadora-de-sapatos',S1:'https://achadinhosshop.redevix.com/categoria/black-friday/',S2:'https://appsbygio.com/blog/produtos-mais-vendidos-na-shopee/',S3:'https://mimosdelas.netlify.app/',Z1:'https://www.amazon.com.br/gp/bestsellers/kitchen/17124745011',Z2:'https://www.amazon.com.br/gp/bestsellers/kitchen/17124910011',Z3:'https://www.amazon.com.br/gp/bestsellers/kitchen/17124911011',Z4:'https://www.amazon.com.br/gp/bestsellers/home/17100587011',Z5:'https://www.amazon.com.br/gp/bestsellers/kitchen/17124717011',Z6:'https://www.amazon.com.br/gp/bestsellers/furniture/23691544011',Z7:'https://www.amazon.com.br/gp/bestsellers/kitchen/17124930011',Z8:'https://www.amazon.com.br/gp/bestsellers/hi/17113550011'};
+const U={H:'https://www.mercadolivre.com.br/afiliados/hub',A:'https://lista.mercadolivre.com.br/casa-moveis-decoracao/cozinha/armazenamento-organizacao/organizadores-cozinha/organizadores-armarios/',T:'https://lista.mercadolivre.com.br/casa-moveis-decoracao/cozinha/armazenamento-organizacao/organizadores-cozinha/organizadores-talheres/',K:'https://lista.mercadolivre.com.br/casa-moveis-decoracao/cozinha/',M:'https://lista.mercadolivre.com.br/mop',ME:'https://lista.mercadolivre.com.br/mop-eletrico-limpeza',P:'https://lista.mercadolivre.com.br/potes-de-vidro-para-temperos',PP:'https://lista.mercadolivre.com.br/porta-potes',CB:'https://lista.mercadolivre.com.br/casa-moveis-decoracao/organizacao-casa/organizadores-roupa/cabideiros/',CS:'https://lista.mercadolivre.com.br/caixa-organizadora-sapatos',CG:'https://lista.mercadolivre.com.br/caixas-organizadoras-para-guarda-roupa',CX:'https://lista.mercadolivre.com.br/caixa-organizadora-de-sapatos',S1:'https://achadinhosshop.redevix.com/categoria/black-friday/',S2:'https://appsbygio.com/blog/produtos-mais-vendidos-na-shopee/',S3:'https://mimosdelas.netlify.app/',Z1:'https://www.amazon.com.br/gp/bestsellers/kitchen/17124745011',Z2:'https://www.amazon.com.br/gp/bestsellers/kitchen/17124910011',Z3:'https://www.amazon.com.br/gp/bestsellers/kitchen/17124911011',Z4:'https://www.amazon.com.br/gp/bestsellers/home/17100587011',Z5:'https://www.amazon.com.br/gp/bestsellers/kitchen/17124717011',Z6:'https://www.amazon.com.br/gp/bestsellers/furniture/23691544011',Z7:'https://www.amazon.com.br/gp/bestsellers/kitchen/17124930011',Z8:'https://www.amazon.com.br/gp/bestsellers/hi/17113550011'};
 // loja, nome, preço, antigo, nota, volume, v=vendidos a=avaliações, selo, tipo, visual 1-5, irrita, paz, fonte
 const BASE=[
 ['ml','Kit 14 organizadores de gaveta Rebirth',45.9,139.9,4.9,1e4,'v','1º em organizadores de armário','Organização',5,'Abrir a gaveta e não achar nada','Cada coisa no seu lugar','A'],
 ['ml','Kit 25 organizadores de acrílico Rebirth',72.99,157.55,4.9,1e4,'v','Mais vendido','Organização',5,'Gaveta que virou depósito','Ver tudo de uma vez só','A'],
-['ml','Kit 6 organizadores de geladeira Dasv',67.39,98.67,4.8,1e4,'v','2º em organizadores de armário','Cozinha',5,'Verdura esquecida no fundo da geladeira','Geladeira que dá gosto de abrir','A'],
+['ml','Kit 6 organizadores de geladeira Dasv',70.05,98.67,4.8,1e4,'v','2º em organizadores de armário','Cozinha',5,'Verdura esquecida no fundo da geladeira','Geladeira que dá gosto de abrir','A'],
 ['ml','Kit 10 potes de vidro 370 ml Vitrex',95,null,4.9,1e5,'v','1º em cozinha','Cozinha',4,'Pote manchado e sem tampa','Marmita da semana pronta','K'],
 ['ml','Porta-talheres inox de pia',27.48,null,4.8,1e4,'v','2º em porta-talheres','Cozinha',4,'Talher molhado espalhado na pia','Pia livre e talher seco','T'],
 ['ml','Porta-talheres extensível duplo',58.9,119,4.9,1e4,'v','5º em porta-talheres','Cozinha',5,'Garfo misturado com colher','Gaveta que cabe tudo','T'],
@@ -41,13 +41,90 @@ const BASE=[
 ['az','Kit 7 organizadores de gaveta Acrimet',32.41,null,4.7,8646,'a','21º em organização de cozinha','Organização',5,'A gaveta da bagunça','A gaveta que todo mundo quer','Z5'],
 ['az','Carrinho organizador 3 prateleiras',94.9,null,4.2,2169,'a','1º em carrinhos de cozinha','Organização',4,'Sem bancada para nada','Uma bancada que anda','Z6'],
 ['az','Kit 2 suportes de esponja em inox',13.9,null,4.7,137,'a','1º em suportes de utensílios','Cozinha',5,'Esponja encharcada na cuba','Esponja seca e fora da pia','Z7'],
-['az','Suporte de parede para vassouras',38.9,null,4.8,89,'a','10º em organização para casa','Limpeza',5,'Vassoura que cai toda hora','Área de serviço em ordem','Z8']
-].map((a,i)=>({id:'b'+(i+1),n:i+1,loja:a[0],nome:a[1],preco:a[2],antigo:a[3],nota:a[4],vol:a[5],tv:a[6],selo:a[7],cat:a[8],vis:a[9],irrita:a[10],paz:a[11],fonte:U[a[12]]}));
+['az','Suporte de parede para vassouras',38.9,null,4.8,89,'a','10º em organização para casa','Limpeza',5,'Vassoura que cai toda hora','Área de serviço em ordem','Z8'],
+["ml","Porta-temperos giratório com 12 potes de vidro Sólar",42.87,99.9,4.9,10000,"v","Mais vendido","Cozinha",5,"Tempero espalhado em três armários","Tudo num giro só","H",12,0],
+["ml","Kit 10 potes com trava 750 ml Ponte Lar",31.99,55.9,4.8,50000,"v","Mais vendido","Cozinha",4,"Sobra de comida em pote de sorvete","Geladeira com pote que combina","H",22,1],
+["ml","Dispenser de detergente 3 em 1 inox com porta-esponja",36.77,69.9,4.8,10000,"v","Mais vendido","Cozinha",5,"Detergente e bucha largados na pia","Tudo num lugar só","H",12,0],
+["ml","Escorredor de louça inox 2 andares Vyrox",99.99,189.99,4.7,10000,"v","Mais vendido","Cozinha",5,"Louça empilhada em cima do pano","Louça seca e bancada livre","H",12,0],
+["ml","Porta-talheres inox 4 divisórias Nany Pink",27.5,39.9,4.8,5000,"v","Mais vendido","Cozinha",4,"Talher pingando na bancada","Cada talher no seu canto","H",12,0],
+["ml","Kit 4 organizadores de geladeira 2 L em acrílico",69.84,97.0,4.9,10000,"v","Mais vendido","Cozinha",5,"Geladeira em que nada se acha","Tudo à vista ao abrir","H",16,1],
+["ml","Kit 6 potes de vidro para tempero",49.54,68.81,4.8,50000,"v","Mais vendido","Cozinha",4,"Pacotinho de tempero rasgado","Tempero fechado e bonito","H",12,0],
+["ml","Kit 12 potes com trava 800 ml Mr. Ogro",34.99,48.9,4.8,10000,"v","Mais vendido","Cozinha",4,"Marmita que vaza na mochila","Marmita fechada de verdade","H",16,1],
+["ml","Escorredor de louça suspenso 85 cm Zelvi",164.99,297.86,4.7,5000,"v","Mais vendido","Cozinha",5,"Pia tomada pelo escorredor","A pia inteira de volta","H",18,1],
+["ml","Porta-talheres de bambu 4 divisórias",34.93,49.9,4.7,5000,"v","Oferta","Cozinha",4,"Gaveta de talher bagunçada","Gaveta de bambu em ordem","H",12,0],
+["ml","Estante para micro-ondas em aço",99.9,137.38,4.6,5000,"v","Mais vendido","Cozinha",5,"Micro-ondas roubando a bancada","Bancada livre para cozinhar","H",16,1],
+["ml","Kit 10 organizadores de acrílico para despensa",77.9,119.9,4.8,10000,"v","Mais buscado","Organização",5,"Despensa em que tudo cai","Despensa separada por tipo","H",15,1],
+["ml","Kit 6 potes de tempero com tampa de bambu Seiri",39.9,74.67,4.9,10000,"v","Mais vendido","Cozinha",5,"Potes de tempero todos diferentes","Prateleira toda igual","H",12,0],
+["ml","Jogo de 14 potes herméticos empilháveis",116.0,199.9,4.9,1000,"v","Mais buscado","Cozinha",5,"Pacote aberto preso com elástico","Mantimento fechado e empilhado","H",19,1],
+["ml","Kit 3 dispensers para sabão em pó e amaciante",46.97,155.0,4.8,1000,"v","Mais vendido","Lavanderia",5,"Caixa de sabão molhada e rasgada","Lavanderia com cara de revista","H",20,1],
+["ml","Kit 12 utensílios de silicone Aristus",42.99,78.98,4.9,50000,"v","Mais vendido","Cozinha",4,"Colher de metal riscando a panela","Panela sem risco","H",12,0],
+["ml","Kit de utensílios de silicone com facas inox",78.99,111.0,4.8,50000,"v","Mais vendido","Cozinha",4,"Utensílio velho e desparelhado","Um conjunto só na bancada","H",16,1],
+["ml","Cortador e fatiador de legumes 16 peças",39.77,59.9,4.6,10000,"v","Mais vendido","Cozinha",5,"Meia hora cortando legume","Legume cortado em minutos","H",12,0],
+["ml","Coador de café inox reutilizável 103",30.19,59.99,4.7,50000,"v","Mais vendido","Cozinha",4,"Acabou o filtro bem na hora do café","Café sem filtro de papel","H",12,0],
+["ml","Jogo de panelas antiaderente 10 peças",195.99,299.0,4.7,100000,"v","Mais vendido","Cozinha",3,"Ovo grudado na frigideira","Comida que solta da panela","H",12,0],
+["ml","Escumadeira de arame para fritura 14 cm",19.0,null,4.8,5000,"v","Mais buscado","Cozinha",3,"Pastel escorrendo óleo","Fritura escorrida direito","H",17,1],
+["ml","Tapioqueira polvilhador com peneira",27.61,null,4.7,5000,"v","Mais vendido","Cozinha",5,"Goma de tapioca espalhada no fogão","Tapioca lisinha sem sujeira","H",24,1],
+["ml","Kit 3 colheres de pau em madeira maciça",29.9,39.9,4.8,1000,"v","Mais buscado","Cozinha",3,"Colher de pau rachada","Colher nova que dura","H",17,1],
+["ml","Queijeira com tampa em acrílico 18 cm",36.9,52.9,4.8,1000,"v","Mais vendido","Cozinha",4,"Queijo ressecado na geladeira","Queijo protegido e bonito na mesa","H",17,1],
+["ml","Faqueiro Tramontina Búzios 24 peças",75.99,129.99,4.8,50000,"v","Mais vendido","Cozinha",3,"Garfo de um jeito, faca de outro","Mesa posta combinando","H",12,0],
+["ml","Kit 4 sacos organizadores para edredom 90 L",55.49,104.6,null,50000,"v","Mais vendido","Quarto",5,"Edredom que não cabe em lugar nenhum","Edredom guardado e sem poeira","H",16,1],
+["ml","Kit 2 colmeias de gaveta com 24 divisórias Ciclo",27.5,52.9,4.9,10000,"v","Mais buscado","Quarto",5,"Meia sem par na gaveta","Cada meia na sua casinha","H",12,0],
+["ml","Kit 5 colmeias organizadoras de gaveta Stobaza",35.67,42.99,4.8,10000,"v","Mais vendido","Quarto",5,"Gaveta de roupa íntima embolada","Gaveta dobrada e separada","H",32,1],
+["ml","Kit 6 sacos para edredom com zíper Nany Pink",61.5,78.9,4.7,10000,"v","Mais vendido","Quarto",5,"Roupa de cama caindo do armário","Tudo com zíper e com alça","H",17,1],
+["ml","Kit 4 caixas organizadoras para guarda-roupa",54.0,79.9,4.8,5000,"v","Mais buscado","Quarto",5,"Camiseta que desmonta a pilha","Pilha que não cai mais","H",18,1],
+["ml","Kit 2 caixas organizadoras para cobertor Wiki Home",34.92,78.9,4.4,1000,"v","Mais vendido","Quarto",4,"Cobertor em cima do armário","Cobertor numa caixa só","H",16,1],
+["ml","Closet aberto com 6 prateleiras Irsina",78.49,129.9,4.7,10000,"v","Oferta","Quarto",5,"Roupa em cima da cadeira","Um closet onde não tinha nada","H",17,1],
+["ml","Guarda-roupa dobrável com 8 prateleiras Irsina",99.9,138.0,4.6,10000,"v","Mais vendido","Quarto",5,"Roupa sem lugar para guardar","Guarda-roupa montado no mesmo dia","H",17,1],
+["ml","Arara com prateleiras para roupa e sapato Vittak",54.9,78.99,4.5,10000,"v","Mais buscado","Quarto",4,"Bolsa, roupa e sapato pelo quarto","Tudo pendurado num canto","H",17,1],
+["ml","Organizador de pendurar com 4 prateleiras",46.06,98.0,4.9,100,"v","Mais compartilhado","Quarto",4,"Vão sobrando no armário","Quatro prateleiras a mais","H",18,1],
+["ml","Kit 5 suportes adesivos para banheiro sem furar",48.9,59.99,4.6,10000,"v","Mais vendido","Banheiro",5,"Shampoo no chão do box","Box livre e sem furar parede","H",12,0],
+["ml","Kit 2 prateleiras adesivas para box Pétalas Douradas",28.99,49.9,4.8,10000,"v","Mais compartilhado","Banheiro",5,"Frasco caindo na hora do banho","Tudo na altura da mão","H",27,1],
+["ml","Conjunto de banheiro 6 peças com bambu Shokki preto",72.9,139.9,4.9,5000,"v","Mais buscado","Banheiro",5,"Banheiro sem nada que combine","Banheiro de hotel em casa","H",16,1],
+["ml","Conjunto de banheiro 6 peças com bambu Shokki branco",76.9,129.9,4.9,1000,"v","Mais vendido","Banheiro",5,"Pia do banheiro sem graça","Lavabo pronto para visita","H",16,1],
+["ml","Organizador de cosméticos para banheiro",34.78,48.99,4.7,1000,"v","Mais vendido","Banheiro",5,"Creme e perfume tomando a pia","Penteadeira em ordem","H",12,0],
+["ml","Porta-maquiagem de 2 andares",33.59,82.9,4.8,1000,"v","Mais vendido","Banheiro",5,"Maquiagem perdida na necessaire","Tudo à vista na hora de se arrumar","H",21,1],
+["ml","Kit 3 cestos de bambu com forro Nany Pink",47.9,78.9,4.7,10000,"v","Mais vendido","Organização",4,"Miudeza espalhada pela casa","Cesto bonito que esconde tudo","H",19,1],
+["ml","Kit 3 cestos de bambu com forro lavável Sólar",46.77,69.9,4.8,10000,"v","Mais vendido","Organização",4,"Prateleira cheia de coisa solta","Prateleira leve e arrumada","H",12,0],
+["ml","Kit 4 cestos dobráveis cinza Ciclo",55.99,99.9,4.9,10000,"v","Mais vendido","Organização",4,"Brinquedo e pano por todo lado","Guardou, acabou a bagunça","H",12,0],
+["ml","Nicho de parede 28x40 para banheiro",48.99,69.4,4.9,10000,"v","Oferta","Banheiro",4,"Banheiro sem lugar para nada","Um nicho sem quebrar parede","H",12,0],
+["ml","Porta-shampoo de canto com vidro",28.14,35.18,4.8,5000,"v","Viral","Banheiro",4,"Canto do box desperdiçado","O canto virou prateleira","H",16,1],
+["ml","Kit 2 prateleiras de vidro para canto",31.9,33.9,4.8,1000,"v","Oferta","Banheiro",4,"Sabonete derretendo no chão","Prateleira limpa e discreta","H",19,1],
+["ml","Carrinho organizador estreito com 4 prateleiras Vittak",48.9,58.7,4.7,1000,"v","Oferta","Organização",5,"Vão vazio ao lado da máquina","O vão virou armário","H",12,0],
+["ml","Mop giratório 13 litros",155.1,null,4.7,10000,"v","Mais compartilhado","Limpeza",4,"Balde pesado e pano pingando","Chão limpo de pé","H",12,0],
+["ml","Suporte inox para vassoura e rodo",29.9,49.9,4.9,10000,"v","Mais vendido","Limpeza",5,"Vassoura atrás da porta","Vassoura na parede, chão livre","H",12,0],
+["ml","Escova elétrica 12 em 1 com cabo longo Epsilon",59.99,199.9,4.7,10000,"v","Mais vendido","Limpeza",5,"Dor nas costas para lavar o box","Box limpo sem abaixar","H",12,0],
+["ml","Escova elétrica de limpeza DeckCasa",65.98,77.99,4.7,250000,"v","Mais vendido","Limpeza",5,"Rejunte escuro que não sai","Rejunte claro sem esfregar","H",12,0],
+["ml","Escova elétrica 5 em 1 giratória",39.51,41.59,4.4,10000,"v","","Limpeza",5,"Gordura presa no fogão","A escova faz a força","H",12,0],
+["ml","Limpador de frestas para trilho de janela",19.0,null,4.5,500,"v","","Limpeza",5,"Trilho da janela preto de poeira","Trilho limpo numa passada","H",12,0],
+["ml","Varal de chão 3 andares Kontuz",69.9,219.9,4.6,250000,"v","Mais vendido","Lavanderia",4,"Roupa molhada na cadeira","Uma máquina inteira num varal","H",21,1],
+["ml","Varal suspenso inox com 40 prendedores",23.49,69.99,4.9,10000,"v","Mais vendido","Lavanderia",5,"Meia e calcinha tomando o varal","Quarenta peças num gancho","H",12,0],
+["ml","Varal dobrável com rodinhas Irsina",78.99,129.99,4.6,10000,"v","Mais vendido","Lavanderia",4,"Varal que não sai do lugar","Leva a roupa até o sol","H",17,1],
+["ml","Luminária LED com sensor para armário",26.99,38.56,null,10000,"v","Mais vendido","Casa",5,"Armário escuro em que nada se vê","Abriu, acendeu","H",22,1],
+["ml","Luminária LED 60 cm com sensor recarregável",34.88,41.1,4.6,10000,"v","Mais vendido","Casa",5,"Bancada escura para cozinhar","Luz na bancada sem fio","H",20,1],
+["ml","Abajur LED de mesa sem fio",30.84,33.9,4.9,5000,"v","Mais vendido","Quarto",4,"Luz forte antes de dormir","Luz baixinha sem tomada","H",12,0],
+["ml","Abajur LED touch recarregável",34.09,49.99,null,500,"v","Mais buscado","Quarto",4,"Fio de abajur pelo quarto","Um toque e luz de aconchego","H",20,1],
+["ml","Refletor solar com sensor de presença",49.9,74.9,4.6,10000,"v","Mais vendido","Casa",4,"Quintal escuro na hora de entrar","Luz que acende sozinha","H",12,0],
+["ml","Kit 6 arandelas solares de luz quente",62.78,146.0,null,5000,"v","Mais vendido","Casa",5,"Muro apagado à noite","Área externa de pousada","H",12,0],
+["ml","Rolo adesivo de mármore branco 60x300 cm",43.99,93.7,4.8,5000,"v","Mais vendido","Casa",5,"Bancada feia sem verba para obra","Cara de mármore sem quebradeira","H",27,1],
+["ml","Manta de sofá 240x180 cm",39.98,null,4.6,10000,"v","Mais vendido","Sala",5,"Sofá manchado que envergonha","Sofá com cara de novo","H",16,1],
+["ml","Kit 2 mantas de sofá 220x150 cm",63.99,77.9,4.7,5000,"v","Mais vendido","Sala",4,"Almofada e sofá sem graça","Sala aconchegante em um minuto","H",16,1],
+["ml","Protetor de sofá matelado 4 lugares",69.74,99.98,4.5,5000,"v","Mais vendido","Sala",5,"Pelo do pet no sofá","Sofá protegido do pet","H",16,1],
+["ml","Manta de sofá gigante 400x180 cm",64.99,78.9,4.7,10000,"v","Mais vendido","Sala",5,"Manta que nunca cobre tudo","O sofá inteiro coberto","H",12,0],
+["ml","Capa de sofá 2 lugares de malha com fixador",43.2,54.0,4.7,1000,"v","Viral","Sala",5,"Capa que sai do lugar","Capa que fica presa","H",12,0],
+["ml","Jogo de lençol casal 400 fios com elástico",31.39,51.9,null,250000,"v","Mais vendido","Quarto",3,"Lençol áspero e cheio de bolinha","Cama macia de hotel","H",12,0],
+["ml","Jogo de lençol queen 400 fios ponto palito",31.99,49.9,4.7,250000,"v","Mais vendido","Quarto",3,"Lençol que escapa do colchão","Cama esticada o dia todo","H",12,0],
+["ml","Jogo de lençol solteiro 400 fios ponto palito",27.48,39.99,4.8,10000,"v","Mais vendido","Quarto",3,"Cama de solteiro sem capricho","Cama bem arrumada gastando pouco","H",12,0],
+["ml","Kit colcha queen matelada 3 peças Rubi",69.0,78.9,4.7,5000,"v","Viral","Quarto",4,"Cama com cara de bagunça","Quarto pronto em um minuto","H",12,0],
+["ml","Lixeira automática 16 L com sensor quadrada",61.73,249.99,4.8,10000,"v","Mais vendido","Cozinha",5,"Abrir a lixeira com a mão suja","A tampa abre sozinha","H",12,0],
+["ml","Lixeira automática 12 L com sensor Vittak",67.9,83.9,4.8,10000,"v","Mais vendido","Banheiro",5,"Lixeira aberta no banheiro","Fechada e sem encostar","H",12,0],
+["ml","Lixeira com pedal 15 L Iwang",34.55,null,4.8,1000,"v","Mais vendido","Cozinha",4,"Cheiro de lixo na cozinha","Lixo tampado, cozinha sem cheiro","H",12,0],
+["ml","Lixeira inox com pedal 5 L Ke-Home",53.99,58.9,4.7,5000,"v","Viral","Banheiro",4,"Cestinho de plástico quebrado","Inox que combina com tudo","H",12,0]
+].map((a,i)=>({id:'b'+(i+1),n:i<39?i+1:i+15,loja:a[0],nome:a[1],preco:a[2],antigo:a[3],nota:a[4],vol:a[5],tv:a[6],selo:a[7],cat:a[8],vis:a[9],irrita:a[10],paz:a[11],fonte:U[a[12]],pc:a[13]||null,ex:a[14]||0}));
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),R=v=>'R$ '+Number(v).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}),N=v=>Number(v).toLocaleString('pt-BR');
 const hoje=(d=new Date())=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const ICO={radar:['Radar','<path d="M12 3a9 9 0 1 0 9 9M12 7a5 5 0 1 0 5 5M12 12l7-7"/>'],criar:['Criar','<rect x="3" y="4" width="13" height="16" rx="3"/><path d="M19 7v10M22 9v6"/>'],linha:['Conteúdo','<path d="M4 6h16M4 12h16M4 18h9"/>'],agente:['Agente','<path d="M4 5h16v11H11l-5 4v-4H4z"/>'],result:['Resultados','<path d="M4 20V11M10 20V5M16 20v-7M21 20H3"/>']};
 const EST={topo:'Em cima',centro:'No centro',base:'Embaixo'};
-let S={tab:'radar',loja:'todas',sel:'b1',est:'centro',tx:null,chat:[]};
+let S={lim:12,tab:'radar',loja:'todas',sel:'b1',est:'centro',tx:null,chat:[]};
 let extra=[],res=[],cfg={com:{},logo:{}},img=[null,null],db=null,ocupado=false;
 const cap=n=>window.claude?.use?window.claude.use(n).catch(()=>null):Promise.resolve(null);
 const sampleP=cap('sample'),downP=cap('downloads');
@@ -63,10 +140,10 @@ const chip=l=>`<span class="chip ${l}">${cfg.logo[l]?`<img src="${esc(cfg.logo[l
 const prova=p=>(p.vol?`${p.tv==='v'?'+':''}${N(p.vol)} ${p.tv==='v'?'vendidos':'avaliações'}`:'Sem número de vendas')+(p.nota?` · nota ${String(p.nota).replace('.',',')}`:'');
 const oficial=p=>/^https:\/\/([\w-]+\.)*(mercadolivre\.com\.br|shopee\.com\.br|amazon\.com\.br)\//.test(p.fonte||'');
 const elet=p=>/processador|aspirador|umidificador|elétrica/i.test(p.nome);
-const taxa=p=>p.loja==='ml'?(cfg.com.ml||(elet(p)?5:12)):cfg.com[p.loja]||null;
-const ganho=p=>{const t=taxa(p);return t?`Comissão estimada: ${R(p.preco*t/100)} (${N(t)}%)`:'Comissão: preencha em Resultados'};
+const taxa=p=>p.pc?p.pc:p.loja==='ml'?(cfg.com.ml||(elet(p)?5:12)):cfg.com[p.loja]||null;
+const ganho=p=>{const t=taxa(p);return t?`${p.pc?'Comissão':'Comissão estimada'}: ${R(p.preco*t/100)} (${N(t)}%${p.ex?', com ganho extra':''})`:'Comissão: preencha em Resultados'};
 const lojaUrl=p=>{const q=encodeURIComponent(p.nome);return p.link||(p.loja==='ml'?'https://lista.mercadolivre.com.br/'+encodeURIComponent(p.nome.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^\w ]/g,'').trim().replace(/ +/g,'-')):p.loja==='sh'?'https://shopee.com.br/search?keyword='+q:'https://www.amazon.com.br/s?k='+q)};
-const card=p=>`<article class="card"><div class="hd"><div><h3>${esc(p.nome)}</h3><p class="soft sm">Achado ${p.n}${p.selo?' · '+esc(p.selo):''}</p></div><span class="dg" title="Temperatura">${p.t}°</span></div><div class="pr">${R(p.preco)}${p.antigo?`<s>${R(p.antigo)}</s>`:''}</div><p class="sm">${esc(prova(p))}<br><span class="soft">${oficial(p)?'Dado da página da loja':'Dado de site de terceiros: confirme na loja'}<br>${ganho(p)}</span></p><div class="row"><button class="pri" data-criar="${p.id}">Criar arte</button><a class="btn" href="${esc(lojaUrl(p))}" target="_blank" rel="noopener">Loja</a><a class="btn" href="${esc(p.fonte)}" target="_blank" rel="noopener">Fonte</a>${p.id[0]==='x'?`<button data-del="${p.id}">Tirar</button>`:''}</div></article>`;
+const card=p=>`<article class="card"><div class="hd"><div><h3>${esc(p.nome)}</h3><p class="soft sm">Achado ${p.n}${p.selo?' · '+esc(p.selo):''}</p></div><span class="dg" title="Temperatura">${p.t}°</span></div><div class="pr">${R(p.preco)}${p.antigo?`<s>${R(p.antigo)}</s>`:''}</div><p class="sm">${esc(prova(p))}<br><span class="soft">${p.pc?'Visto na sua Central de Afiliados em 22/12':oficial(p)?'Dado da página da loja':'Dado de site de terceiros: confirme na loja'}<br>${ganho(p)}</span></p><div class="row"><button class="pri" data-criar="${p.id}">Criar arte</button><a class="btn" href="${esc(lojaUrl(p))}" target="_blank" rel="noopener">Loja</a><a class="btn" href="${esc(p.fonte)}" target="_blank" rel="noopener">Fonte</a>${p.id[0]==='x'?`<button data-del="${p.id}">Tirar</button>`:''}</div></article>`;
 function aviso(t){$('aviso').hidden=!t;$('aviso').textContent=t||''}
 function radar(){
   const T=todos(),h=T.filter(p=>S.loja==='todas'||p.loja===S.loja),top=h[0];
@@ -75,9 +152,9 @@ function radar(){
   $('lojas').innerHTML=[['todas','Todas'],...Object.entries(L)].map(([k,v])=>`<button data-loja="${k}" class="${S.loja===k?'on':''}" aria-pressed="${S.loja===k}">${v} ${k==='todas'?T.length:T.filter(p=>p.loja===k).length}</button>`).join('');
   const q=$('busca').value.toLowerCase(),c=$('cat').value,o=$('ord').value;
   let F=T.filter(p=>(!q||p.nome.toLowerCase().includes(q)||p.cat.toLowerCase().includes(q))&&(!c||p.cat===c));
-  if(o==='p')F.sort((a,b)=>a.preco-b.preco);if(o==='n')F.sort((a,b)=>(b.nota||0)-(a.nota||0));
+  if(o==='p')F.sort((a,b)=>a.preco-b.preco);if(o==='n')F.sort((a,b)=>(b.nota||0)-(a.nota||0));const gr=p=>p.preco*(taxa(p)||0)/100;if(o==='c')F.sort((a,b)=>gr(b)-gr(a));if(o==='pc')F.sort((a,b)=>(taxa(b)||0)-(taxa(a)||0)||b.t-a.t);
   const ks=S.loja==='todas'?Object.keys(L):[S.loja];$('cols').className='cols'+(ks.length===1?' um':'');
-  $('cols').innerHTML=ks.map(k=>{const l=F.filter(p=>p.loja===k);return`<div><div class="row">${chip(k)}<span class="soft sm">${l.length} produtos</span></div><div class="lst">${l.map(card).join('')||'<p class="soft">Nada com esse filtro.</p>'}</div></div>`}).join('');
+  $('cols').innerHTML=ks.map(k=>{const l=F.filter(p=>p.loja===k);return`<div><div class="row">${chip(k)}<span class="soft sm">${l.length} produtos</span></div><div class="lst">${l.slice(0,S.lim).map(card).join('')||'<p class="soft">Nada com esse filtro.</p>'}</div>${l.length>S.lim?`<button data-mais="1" style="margin-top:14px;width:100%">Mostrar mais (${l.length-S.lim})</button>`:''}</div>`}).join('');
 }
 function cats(){const v=$('cat').value;$('cat').innerHTML='<option value="">Todos</option>'+[...new Set(todos().map(p=>p.cat))].sort().map(c=>`<option>${esc(c)}</option>`).join('');$('cat').value=v}
 // artes
@@ -158,7 +235,7 @@ function start(d){
   if(d?.tab)S={...S,...d};S.tx||=padrao(acha(S.sel));cats();radar();campos();chat();ajustes();$('rd').value=hoje();
   $('atalhos').innerHTML=['Quais 5 produtos eu anuncio hoje?','Monte 7 dias de conteúdo','Escreva 5 ganchos para produtos da Shopee'].map(q=>`<button data-perg="${q}">${q}</button>`).join('');ir(S.tab);
   document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const a=b.dataset;
-    if(a.tab){ir(a.tab);scrollTo(0,0)}if(a.loja){S.loja=a.loja;radar()}if(a.criar){escolhe(a.criar);ir('criar');scrollTo(0,0)}if(a.perg)pergunta(a.perg);if(a.est){S.est=a.est;campos()}
+    if(a.tab){ir(a.tab);scrollTo(0,0)}if(a.loja){S.loja=a.loja;S.lim=12;radar()}if(a.mais){S.lim+=24;radar()}if(a.criar){escolhe(a.criar);ir('criar');scrollTo(0,0)}if(a.perg)pergunta(a.perg);if(a.est){S.est=a.est;campos()}
     if(a.del){extra=extra.filter(p=>p.id!==a.del);if(S.sel===a.del)escolhe('b1');radar();campos();if(db)db.collection('produtos').doc(a.del).delete().catch(()=>aviso('Não consegui apagar.'))}
     if(a.dr){res=res.filter(r=>r.id!==a.dr);result();if(db)db.collection('resultados').doc(a.dr).delete().catch(()=>aviso('Não consegui apagar.'))}});
   for(const i of['busca','cat','ord'])$(i).addEventListener('input',radar);
@@ -173,7 +250,7 @@ function start(d){
   $('fres').onsubmit=async e=>{e.preventDefault();const r={id:'r'+Date.now(),dia:$('rd').value,loja:$('rl').value,cliques:+$('rc').value||0,vendas:+$('rv').value||0,com:+$('rr').value||0};res.push(r);result();for(const i of['rc','rv','rr'])$(i).value='';try{if(!db)throw 0;await db.collection('resultados').doc(r.id).set(r)}catch{aviso('Sem conexão com a sua conta: esse lançamento não ficou salvo.')}};
   $('aj').addEventListener('change',async e=>{const a=e.target.dataset;if(a.cm){cfg.com[a.cm]=+e.target.value||null;radar();guardaCfg()}if(a.lg&&e.target.files[0]){try{const i=await leImg(e.target.files[0]),k=Math.min(1,56/i.height,180/i.width),c=Object.assign(document.createElement('canvas'),{width:Math.max(1,i.width*k|0),height:Math.max(1,i.height*k|0)});c.getContext('2d').drawImage(i,0,0,c.width,c.height);cfg.logo[a.lg]=c.toDataURL('image/png');ajustes();radar();guardaCfg()}catch{aviso('Não consegui abrir essa logo.')}}});
   cap('db').then(async d=>{if(!d)return;db=d;try{const c=await d.doc('config/lojas').get();if(c.exists){const x=c.data();cfg={com:{...x.com},logo:{...x.logo}};ajustes();radar()}}catch{}
-    d.collection('produtos').onSnapshot(s=>{extra=s.docs.map(x=>x.data());cats();radar();if(S.tab!=='criar')campos()},()=>{});
+    d.collection('produtos').onSnapshot(s=>{extra=s.docs.map(x=>x.data()).filter(x=>!BASE.some(b=>b.nome.toLowerCase()===String(x.nome).toLowerCase()));cats();radar();if(S.tab!=='criar')campos()},()=>{});
     d.collection('resultados').onSnapshot(s=>{res=s.docs.map(x=>x.data());result()},()=>{})});
   window.claude?.hot?.snapshot(()=>S);
 }
