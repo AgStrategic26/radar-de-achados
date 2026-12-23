@@ -1,6 +1,6 @@
 {
 const L={ml:'Mercado Livre',sh:'Shopee',az:'Amazon'},C={ml:'#ffe600',sh:'#ff6a45',az:'#ffffff'};
-const U={H:'https://www.mercadolivre.com.br/afiliados/hub',A:'https://lista.mercadolivre.com.br/casa-moveis-decoracao/cozinha/armazenamento-organizacao/organizadores-cozinha/organizadores-armarios/',T:'https://lista.mercadolivre.com.br/casa-moveis-decoracao/cozinha/armazenamento-organizacao/organizadores-cozinha/organizadores-talheres/',K:'https://lista.mercadolivre.com.br/casa-moveis-decoracao/cozinha/',M:'https://lista.mercadolivre.com.br/mop',ME:'https://lista.mercadolivre.com.br/mop-eletrico-limpeza',P:'https://lista.mercadolivre.com.br/potes-de-vidro-para-temperos',PP:'https://lista.mercadolivre.com.br/porta-potes',CB:'https://lista.mercadolivre.com.br/casa-moveis-decoracao/organizacao-casa/organizadores-roupa/cabideiros/',CS:'https://lista.mercadolivre.com.br/caixa-organizadora-sapatos',CG:'https://lista.mercadolivre.com.br/caixas-organizadoras-para-guarda-roupa',CX:'https://lista.mercadolivre.com.br/caixa-organizadora-de-sapatos',S1:'https://achadinhosshop.redevix.com/categoria/black-friday/',S2:'https://appsbygio.com/blog/produtos-mais-vendidos-na-shopee/',S3:'https://mimosdelas.netlify.app/',Z1:'https://www.amazon.com.br/gp/bestsellers/kitchen/17124745011',Z2:'https://www.amazon.com.br/gp/bestsellers/kitchen/17124910011',Z3:'https://www.amazon.com.br/gp/bestsellers/kitchen/17124911011',Z4:'https://www.amazon.com.br/gp/bestsellers/home/17100587011',Z5:'https://www.amazon.com.br/gp/bestsellers/kitchen/17124717011',Z6:'https://www.amazon.com.br/gp/bestsellers/furniture/23691544011',Z7:'https://www.amazon.com.br/gp/bestsellers/kitchen/17124930011',Z8:'https://www.amazon.com.br/gp/bestsellers/hi/17113550011'};
+const U={HS:'https://affiliate.shopee.com.br/offer/product_offer',H:'https://www.mercadolivre.com.br/afiliados/hub',A:'https://lista.mercadolivre.com.br/casa-moveis-decoracao/cozinha/armazenamento-organizacao/organizadores-cozinha/organizadores-armarios/',T:'https://lista.mercadolivre.com.br/casa-moveis-decoracao/cozinha/armazenamento-organizacao/organizadores-cozinha/organizadores-talheres/',K:'https://lista.mercadolivre.com.br/casa-moveis-decoracao/cozinha/',M:'https://lista.mercadolivre.com.br/mop',ME:'https://lista.mercadolivre.com.br/mop-eletrico-limpeza',P:'https://lista.mercadolivre.com.br/potes-de-vidro-para-temperos',PP:'https://lista.mercadolivre.com.br/porta-potes',CB:'https://lista.mercadolivre.com.br/casa-moveis-decoracao/organizacao-casa/organizadores-roupa/cabideiros/',CS:'https://lista.mercadolivre.com.br/caixa-organizadora-sapatos',CG:'https://lista.mercadolivre.com.br/caixas-organizadoras-para-guarda-roupa',CX:'https://lista.mercadolivre.com.br/caixa-organizadora-de-sapatos',S1:'https://achadinhosshop.redevix.com/categoria/black-friday/',S2:'https://appsbygio.com/blog/produtos-mais-vendidos-na-shopee/',S3:'https://mimosdelas.netlify.app/',Z1:'https://www.amazon.com.br/gp/bestsellers/kitchen/17124745011',Z2:'https://www.amazon.com.br/gp/bestsellers/kitchen/17124910011',Z3:'https://www.amazon.com.br/gp/bestsellers/kitchen/17124911011',Z4:'https://www.amazon.com.br/gp/bestsellers/home/17100587011',Z5:'https://www.amazon.com.br/gp/bestsellers/kitchen/17124717011',Z6:'https://www.amazon.com.br/gp/bestsellers/furniture/23691544011',Z7:'https://www.amazon.com.br/gp/bestsellers/kitchen/17124930011',Z8:'https://www.amazon.com.br/gp/bestsellers/hi/17113550011'};
 // loja, nome, preço, antigo, nota, volume, v=vendidos a=avaliações, selo, tipo, visual 1-5, irrita, paz, fonte
 const BASE=[
 ['ml','Kit 14 organizadores de gaveta Rebirth',45.9,139.9,4.9,1e4,'v','1º em organizadores de armário','Organização',5,'Abrir a gaveta e não achar nada','Cada coisa no seu lugar','A'],
@@ -118,7 +118,73 @@ const BASE=[
 ["ml","Lixeira automática 16 L com sensor quadrada",61.73,249.99,4.8,10000,"v","Mais vendido","Cozinha",5,"Abrir a lixeira com a mão suja","A tampa abre sozinha","H",12,0],
 ["ml","Lixeira automática 12 L com sensor Vittak",67.9,83.9,4.8,10000,"v","Mais vendido","Banheiro",5,"Lixeira aberta no banheiro","Fechada e sem encostar","H",12,0],
 ["ml","Lixeira com pedal 15 L Iwang",34.55,null,4.8,1000,"v","Mais vendido","Cozinha",4,"Cheiro de lixo na cozinha","Lixo tampado, cozinha sem cheiro","H",12,0],
-["ml","Lixeira inox com pedal 5 L Ke-Home",53.99,58.9,4.7,5000,"v","Viral","Banheiro",4,"Cestinho de plástico quebrado","Inox que combina com tudo","H",12,0]
+["ml","Lixeira inox com pedal 5 L Ke-Home",53.99,58.9,4.7,5000,"v","Viral","Banheiro",4,"Cestinho de plástico quebrado","Inox que combina com tudo","H",12,0],
+["sh","Porta-frios duplo com fundo removível",14.84,null,null,9000,"m","Mais vendidos do mês","Cozinha",5,"Queijo e presunto ressecados","Frios separados e fresquinhos","HS",13.0,0],
+["sh","Dispenser de ovos para geladeira",15.99,null,null,2000,"m","","Cozinha",5,"Bandeja de ovo tomando a geladeira","O próximo ovo rola sozinho","HS",9.0,0],
+["sh","Porta-ovos rolante de 4 andares",13.96,null,null,1000,"m","","Cozinha",5,"Ovo quebrado no fundo da geladeira","Trinta ovos num cantinho","HS",10.0,0],
+["sh","Kit 4 potes herméticos com tampa de bambu",39.99,null,null,6000,"m","Mais vendidos do mês","Cozinha",5,"Pacote de arroz aberto no armário","Mantimento bonito e fechado","HS",13.0,0],
+["sh","Kit 12 potes de marmita 800 ml com trava",40.0,null,null,3000,"m","","Cozinha",4,"Marmita sem tampa que combine","A semana inteira organizada","HS",13.0,0],
+["sh","Kit 10 potes herméticos empilháveis Rebirth",79.9,null,null,5000,"m","Mais vendidos do mês","Cozinha",5,"Despensa cheia de pacote solto","Despensa empilhada e fechada","HS",7.0,0],
+["sh","Kit de potes de marmita com tampa 350 e 500 ml",21.99,null,null,4000,"m","","Cozinha",4,"Resto de comida em prato coberto","Porção pronta para o freezer","HS",8.0,0],
+["sh","Kit de prateleiras adesivas para shampoo em metal",14.27,null,null,3000,"m","","Banheiro",5,"Shampoo em pé na beira do box","Box com tudo no lugar","HS",4.0,0],
+["sh","Organizador de sacolas plásticas",8.99,null,null,4000,"m","","Cozinha",5,"A sacola cheia de sacolas","Puxou uma, saiu uma","HS",3.0,0],
+["sh","Kit de etiquetas para temperos e mantimentos",11.69,null,null,2000,"m","","Cozinha",4,"Abrir três potes até achar o sal","Cada pote com o nome","HS",3.0,0],
+["sh","Estante modular de plástico",40.49,null,null,4000,"m","","Organização",4,"Coisa empilhada no chão","Tudo na prateleira","HS",5.0,0],
+["sh","Gancho adesivo transparente para parede",1.89,null,null,3000,"m","","Organização",4,"Medo de furar a parede","Pendurou sem furadeira","HS",3.0,0],
+["sh","Kit de sacos a vácuo com bomba elétrica",25.99,null,null,7000,"m","Mais vendidos do mês","Quarto",5,"Edredom que toma o armário","Edredom do tamanho de um livro","HS",13.0,0],
+["sh","Kit de sacos a vácuo com bomba manual",16.95,null,null,2000,"m","","Quarto",5,"Mala que não fecha","Roupa sem ar, mala com espaço","HS",10.0,0],
+["sh","Kit colmeia para gavetas P, M, G e GG",19.9,null,null,3000,"m","","Quarto",5,"Gaveta que embola de novo","Gaveta dobrada por divisória","HS",13.0,0],
+["sh","Colmeia organizadora de gaveta com divisórias",10.9,null,null,1000,"m","","Quarto",5,"Meia perdida toda manhã","Cada par no seu quadradinho","HS",13.0,0],
+["sh","Caixa organizadora para cobertor e casaco",15.93,null,null,2000,"m","","Quarto",5,"Cobertor empoeirado no alto do armário","Cobertor guardado e limpo","HS",11.0,0],
+["sh","Kit 50 cabides pretos",28.9,null,null,6000,"m","Mais vendidos do mês","Quarto",4,"Cada cabide de um tipo","Armário todo igual","HS",8.0,0],
+["sh","Guarda-roupa portátil desmontável",99.99,null,null,3000,"m","","Quarto",5,"Quarto sem armário","Armário pronto sem marceneiro","HS",3.0,0],
+["sh","Arara com capa e 4 divisórias",54.9,null,null,1000,"m","","Quarto",4,"Roupa limpa em cima da cama","Roupa coberta e pendurada","HS",4.0,0],
+["sh","Kit 7 organizadores em acrílico para gaveta",36.85,null,null,4000,"m","","Organização",5,"Miudeza rolando na gaveta","Gaveta de vitrine","HS",3.0,0],
+["sh","Kit 4 rolos de saco de lixo perfumado, 160 unidades",26.99,null,null,10000,"m","Mais vendidos do mês","Limpeza",4,"Lixo do banheiro cheirando","Lixo sem cheiro e sem vazar","HS",18.0,0],
+["sh","Saco de lixo lavanda 10 L para pia e banheiro",11.29,null,null,10000,"m","Mais vendidos do mês","Limpeza",4,"Cheiro que sobe da lixeira","Lixeira com cheiro de lavanda","HS",13.0,0],
+["sh","Fita de vedação para pia e box",9.98,null,null,5000,"m","Mais vendidos do mês","Banheiro",5,"Canto da pia com mofo","Borda branquinha de novo","HS",3.0,0],
+["sh","Tapete de banheiro de secagem rápida antiderrapante",14.99,null,null,8000,"m","Mais vendidos do mês","Banheiro",5,"Tapete que nunca seca","Pisou, secou","HS",4.0,0],
+["sh","Kit 2 tapetes macios antiderrapantes 60x40",20.98,null,null,5000,"m","Mais vendidos do mês","Banheiro",4,"Tapete que escorrega","Pé firme ao sair do banho","HS",3.0,0],
+["sh","Suporte de papel higiênico com caixa, sem furar",23.49,null,null,1000,"m","","Banheiro",5,"Rolo de papel em cima do vaso","Papel e celular no lugar","HS",8.0,0],
+["sh","Esponja de silicone com porta-sabão",10.0,null,null,10000,"m","Mais vendidos do mês","Banheiro",4,"Bucha velha pendurada no box","Banho com espuma e sem mofo","HS",3.0,0],
+["sh","Escova de banho para os pés e as costas",11.98,null,null,4000,"m","","Banheiro",4,"Abaixar no box para lavar o pé","Pé limpo sem se abaixar","HS",3.0,0],
+["sh","Espuma de limpeza a seco para sofá Zip Clean",14.99,null,null,40000,"m","Mais vendidos do mês","Limpeza",5,"Mancha no sofá que chama atenção","Sofá limpo sem molhar","HS",8.0,0],
+["sh","Percarbonato tira-manchas puro",10.0,null,null,50000,"m","Mais vendidos do mês","Limpeza",5,"Roupa branca que amarelou","Branco de volta na lavagem","HS",13.0,0],
+["sh","Pastilha para limpar máquina de lavar",8.59,null,null,50000,"m","Mais vendidos do mês","Limpeza",5,"Roupa que sai com cheiro ruim","Máquina limpa por dentro","HS",18.0,0],
+["sh","Rodo de silicone para piso e vidro",19.5,null,null,40000,"m","Mais vendidos do mês","Limpeza",5,"Rodo que deixa água para trás","Chão seco numa passada","HS",8.0,0],
+["sh","Escova lava-louça com dispenser de sabão",8.99,null,null,7000,"m","Mais vendidos do mês","Cozinha",5,"Mão engordurada na pia","Panela limpa sem encostar","HS",8.0,0],
+["sh","Escova removedora de pelos de pet",13.99,null,null,10000,"m","Mais vendidos do mês","Limpeza",5,"Pelo de cachorro na roupa preta","Roupa sem pelo em segundos","HS",13.0,0],
+["sh","Kit tira-mofo e limo Saif",33.6,null,null,7000,"m","Mais vendidos do mês","Limpeza",5,"Rejunte preto no box","Box claro sem esfregar tanto","HS",7.0,0],
+["sh","Escova elétrica de limpeza 9 em 1 com cabo",67.99,null,null,8000,"m","Mais vendidos do mês","Limpeza",5,"Esfregar azulejo no braço","A escova gira por você","HS",3.0,0],
+["sh","Kit limpadores perfumados Coala",28.9,null,null,9000,"m","Mais vendidos do mês","Limpeza",3,"Casa limpa que não cheira a limpa","Casa cheirosa o dia todo","HS",13.0,0],
+["sh","Cozedor de ovos elétrico a vapor",29.98,null,null,7000,"m","Mais vendidos do mês","Cozinha",5,"Ovo que racha na panela","Ovo no ponto sem panela","HS",11.0,0],
+["sh","Mini mixer elétrico para café e leite",16.95,null,null,10000,"m","Mais vendidos do mês","Cozinha",4,"Café com leite sem espuma","Espuma de cafeteria em casa","HS",7.0,0],
+["sh","Mini máquina de waffle",39.89,null,null,5000,"m","Mais vendidos do mês","Cozinha",4,"Café da manhã sempre igual","Waffle pronto em minutos","HS",7.0,0],
+["sh","Kit 12 utensílios de silicone para cozinha",34.98,null,null,1000,"m","","Cozinha",4,"Panela riscada pelo garfo","Panela inteira por mais tempo","HS",8.0,0],
+["sh","Chaleira elétrica inox 1,8 L",39.99,null,null,10000,"m","Mais vendidos do mês","Cozinha",3,"Esperar a água ferver no fogão","Água quente em minutos","HS",7.0,0],
+["sh","Processador elétrico de alimentos 3 L",69.0,null,null,3000,"m","","Cozinha",5,"Mão com cheiro de alho","Tempero picado num toque","HS",8.0,0],
+["sh","Manta de sofá luxo em algodão, a partir de 210x140",24.49,null,null,6000,"m","Mais vendidos do mês","Sala",5,"Sofá velho aparecendo na sala","Sofá renovado sem trocar","HS",14.0,0],
+["sh","Manta de sofá gigante 300x180 em algodão",49.99,null,null,7000,"m","Mais vendidos do mês","Sala",5,"Capa que não cobre o braço","Três lugares cobertos","HS",13.0,0],
+["sh","Manta de sofá king 400x180 em algodão",59.99,null,null,5000,"m","Mais vendidos do mês","Sala",5,"Sofá grande sem manta que sirva","Quatro lugares protegidos","HS",13.0,0],
+["sh","Kit 2 mantas de sofá 210x120 em algodão",52.36,null,null,2000,"m","","Sala",4,"Sala sem nenhum aconchego","Sala montada em um minuto","HS",19.0,0],
+["sh","Luminária solar de parede 100 LEDs com sensor",22.99,null,null,4000,"m","","Casa",5,"Corredor externo no escuro","Luz sozinha e sem conta","HS",23.0,0],
+["sh","Kit 4 luminárias solares de parede",22.59,null,null,3000,"m","","Casa",5,"Muro sem vida à noite","Muro iluminado pelo sol","HS",11.0,0],
+["sh","Luminária de teto com ventilador 3 cores",43.99,null,null,10000,"m","Mais vendidos do mês","Casa",5,"Quarto abafado e lâmpada fraca","Luz e vento num bocal só","HS",15.0,0],
+["sh","Luz LED com sensor de presença recarregável",16.99,null,null,2000,"m","","Casa",5,"Tatear a parede de madrugada","Passou, acendeu","HS",13.0,0],
+["sh","Bastão LED magnético recarregável com controle",23.58,null,null,6000,"m","Mais vendidos do mês","Casa",5,"Armário e bancada sem luz","Luz colada onde precisar","HS",6.0,0],
+["sh","Cesto de roupa dobrável grande",13.99,null,null,8000,"m","Mais vendidos do mês","Lavanderia",4,"Roupa suja no chão do banheiro","Roupa no cesto, chão livre","HS",15.0,0],
+["sh","Cesto de roupa suja de bambu 72 L",57.99,null,null,4000,"m","","Lavanderia",4,"Cesto feio no banheiro","Cesto que decora","HS",6.0,0],
+["sh","Kit 2 sacos para lavar tênis na máquina",33.9,null,null,3000,"m","","Lavanderia",5,"Esfregar tênis no tanque","Tênis limpo na máquina","HS",13.0,0],
+["sh","Filtro coletor de pelos para máquina de lavar",9.5,null,null,4000,"m","","Lavanderia",5,"Fiapo grudado na roupa lavada","Roupa que sai sem fiapo","HS",3.0,0],
+["sh","Papa-bolinhas elétrico recarregável",21.69,null,null,2000,"m","","Lavanderia",5,"Blusa boa cheia de bolinha","Blusa com cara de nova","HS",3.0,0],
+["sh","Pote dosador de sabão em pó 2,5 L",17.88,null,null,4000,"m","","Lavanderia",4,"Sabão empedrado na caixa","Dose certa sem derramar","HS",4.0,0],
+["sh","Jogo de lençol 400 fios extra macio com fronhas",14.89,null,null,50000,"m","Mais vendidos do mês","Quarto",3,"Lençol que pinica","Cama macia toda noite","HS",15.0,0],
+["sh","Jogo de lençol 400 fios leve com ponto palito",16.9,null,null,20000,"m","Mais vendidos do mês","Quarto",3,"Cama sem graça","Cama arrumada em um minuto","HS",11.0,0],
+["sh","Jogo de cama percal 500 fios queen",42.57,null,null,3000,"m","","Quarto",3,"Lençol fino que rasga","Toque de hotel em casa","HS",7.0,0],
+["sh","Lixeira automática 12 L com sensor infravermelho",56.98,null,null,10000,"m","Mais vendidos do mês","Cozinha",5,"Tampa da lixeira engordurada","Abriu sem encostar","HS",4.0,0],
+["sh","Lixeira inox 5 L com pedal",49.69,null,null,4000,"m","","Banheiro",4,"Lixeirinha aberta no banheiro","Lixo tampado e discreto","HS",13.0,0],
+["sh","Lixeira automática 16 L recarregável",67.99,null,null,2000,"m","","Cozinha",5,"Lixo aberto na cozinha","Lixo fechado o tempo todo","HS",8.0,0],
+["sh","Lixeira de pia 4 L com tampa click",22.97,null,null,1000,"m","","Cozinha",4,"Casca de fruta na pia","Pia limpa enquanto cozinha","HS",3.0,0]
 ].map((a,i)=>({id:'b'+(i+1),n:i<39?i+1:i+15,loja:a[0],nome:a[1],preco:a[2],antigo:a[3],nota:a[4],vol:a[5],tv:a[6],selo:a[7],cat:a[8],vis:a[9],irrita:a[10],paz:a[11],fonte:U[a[12]],pc:a[13]||null,ex:a[14]||0}));
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),R=v=>'R$ '+Number(v).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}),N=v=>Number(v).toLocaleString('pt-BR');
 const hoje=(d=new Date())=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
@@ -137,13 +203,13 @@ function temp(p){
   return Math.round(45*v+20*n+15*c+20*(p.vis||3)/5);
 }
 const chip=l=>`<span class="chip ${l}">${cfg.logo[l]?`<img src="${esc(cfg.logo[l])}" alt="">`:''}${L[l]}</span>`;
-const prova=p=>(p.vol?`${p.tv==='v'?'+':''}${N(p.vol)} ${p.tv==='v'?'vendidos':'avaliações'}`:'Sem número de vendas')+(p.nota?` · nota ${String(p.nota).replace('.',',')}`:'');
+const prova=p=>(p.vol?`${p.tv==='a'?'':'+'}${N(p.vol)} ${p.tv==='m'?'vendas por mês':p.tv==='v'?'vendidos':'avaliações'}`:'Sem número de vendas')+(p.nota?` · nota ${String(p.nota).replace('.',',')}`:'');
 const oficial=p=>/^https:\/\/([\w-]+\.)*(mercadolivre\.com\.br|shopee\.com\.br|amazon\.com\.br)\//.test(p.fonte||'');
 const elet=p=>/processador|aspirador|umidificador|elétrica/i.test(p.nome);
 const taxa=p=>p.pc?p.pc:p.loja==='ml'?(cfg.com.ml||(elet(p)?5:12)):cfg.com[p.loja]||null;
 const ganho=p=>{const t=taxa(p);return t?`${p.pc?'Comissão':'Comissão estimada'}: ${R(p.preco*t/100)} (${N(t)}%${p.ex?', com ganho extra':''})`:'Comissão: preencha em Resultados'};
 const lojaUrl=p=>{const q=encodeURIComponent(p.nome);return p.link||(p.loja==='ml'?'https://lista.mercadolivre.com.br/'+encodeURIComponent(p.nome.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^\w ]/g,'').trim().replace(/ +/g,'-')):p.loja==='sh'?'https://shopee.com.br/search?keyword='+q:'https://www.amazon.com.br/s?k='+q)};
-const card=p=>`<article class="card"><div class="hd"><div><h3>${esc(p.nome)}</h3><p class="soft sm">Achado ${p.n}${p.selo?' · '+esc(p.selo):''}</p></div><span class="dg" title="Temperatura">${p.t}°</span></div><div class="pr">${R(p.preco)}${p.antigo?`<s>${R(p.antigo)}</s>`:''}</div><p class="sm">${esc(prova(p))}<br><span class="soft">${p.pc?'Visto na sua Central de Afiliados em 22/12':oficial(p)?'Dado da página da loja':'Dado de site de terceiros: confirme na loja'}<br>${ganho(p)}</span></p><div class="row"><button class="pri" data-criar="${p.id}">Criar arte</button><a class="btn" href="${esc(lojaUrl(p))}" target="_blank" rel="noopener">Loja</a><a class="btn" href="${esc(p.fonte)}" target="_blank" rel="noopener">Fonte</a>${p.id[0]==='x'?`<button data-del="${p.id}">Tirar</button>`:''}</div></article>`;
+const card=p=>`<article class="card"><div class="hd"><div><h3>${esc(p.nome)}</h3><p class="soft sm">Achado ${p.n}${p.selo?' · '+esc(p.selo):''}</p></div><span class="dg" title="Temperatura">${p.t}°</span></div><div class="pr">${p.tv==='m'?'<small style="font-size:15px;font-weight:400">a partir de</small> ':''}${R(p.preco)}${p.antigo?`<s>${R(p.antigo)}</s>`:''}</div><p class="sm">${esc(prova(p))}<br><span class="soft">${p.pc?(p.loja==='sh'?'Visto no seu painel de afiliado da Shopee em 22/12':'Visto na sua Central de Afiliados em 22/12'):oficial(p)?'Dado da página da loja':'Dado de site de terceiros: confirme na loja'}<br>${ganho(p)}</span></p><div class="row"><button class="pri" data-criar="${p.id}">Criar arte</button><a class="btn" href="${esc(lojaUrl(p))}" target="_blank" rel="noopener">Loja</a><a class="btn" href="${esc(p.fonte)}" target="_blank" rel="noopener">Fonte</a>${p.id[0]==='x'?`<button data-del="${p.id}">Tirar</button>`:''}</div></article>`;
 function aviso(t){$('aviso').hidden=!t;$('aviso').textContent=t||''}
 function radar(){
   const T=todos(),h=T.filter(p=>S.loja==='todas'||p.loja===S.loja),top=h[0];
