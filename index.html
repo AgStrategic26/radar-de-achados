@@ -112,12 +112,13 @@ Me peça aprovação antes de publicar, comentar ou enviar qualquer coisa. Não 
 .fr{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;align-items:end}.lg{display:flex;justify-content:space-between;gap:12px;align-items:center;border-top:1px solid var(--line);padding:10px 0}
 </style>
 <div class="stack2"><h2>Resultados</h2><div class="kp" id="kp"></div>
+<div class="g"><h3>Minhas vendas</h3><p class="soft sm" id="sinc" style="margin:4px 0 10px"></p><div id="vds"></div></div>
 <div class="g"><h3 style="margin-bottom:14px">Comissão por dia, últimos 14 dias</h3><div id="graf"></div></div>
-<form class="g stack2" id="fres"><h3>Anotar resultado do dia</h3><div class="fr"><label>Dia<input type="date" id="rd" required></label><label>Loja<select id="rl"><option value="ml">Mercado Livre</option><option value="sh">Shopee</option></select></label><label>Cliques<input type="number" id="rc" min="0" inputmode="numeric"></label><label>Vendas<input type="number" id="rv" min="0" inputmode="numeric"></label><label>Comissão (R$)<input type="number" id="rr" min="0" step="0.01" inputmode="decimal" required></label><button class="pri">Salvar</button></div></form>
+<form class="g stack2" id="fres"><h3>Anotar resultado à mão</h3><div class="fr"><label>Dia<input type="date" id="rd" required></label><label>Loja<select id="rl"><option value="ml">Mercado Livre</option><option value="sh">Shopee</option></select></label><label>Cliques<input type="number" id="rc" min="0" inputmode="numeric"></label><label>Vendas<input type="number" id="rv" min="0" inputmode="numeric"></label><label>Comissão (R$)<input type="number" id="rr" min="0" step="0.01" inputmode="decimal" required></label><button class="pri">Salvar</button></div></form>
 <div class="g"><h3>Lançamentos</h3><div id="logs"></div></div>
 <div class="g stack2"><h3>Ajustes das lojas</h3><p class="soft sm">Confira a comissão no painel de cada programa e preencha. Você também pode subir a logo de cada loja para aparecer nos produtos.</p><div id="aj" class="sem"></div></div></div>
 </section>
 </main>
 <nav id="nav" aria-label="Seções"></nav>
-<script src="minerados.js"></script><script src="web.js"></script><script src="app.js?v=5"></script>
+<script>window.__SITE=1</script><script src="minerados.js"></script><script src="web.js"></script><script src="app.js?v=6"></script>
 </body></html>

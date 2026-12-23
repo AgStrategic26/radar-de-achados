@@ -245,7 +245,7 @@ function slide(x,W,H,i,z=1){
   if(im){x.fillStyle='rgba(0,0,0,.2)';x.fillRect(0,0,W,H)}x.shadowColor='rgba(0,0,0,.45)';x.shadowBlur=26;
   txt(x,a,W/2,y,W-180,s,'#fff',500,'center');if(b)txt(x,b,W/2,y+h1+20,W-240,42,'#fff',400,'center');x.shadowBlur=0;x.shadowColor='transparent'
 }
-const padrao=p=>({t0:'isso te irrita',s0:'',t1:'isso te traz paz',s1:'',leg:`${p.irrita}.\n\n${p.paz}, com ${p.nome.charAt(0).toLowerCase()+p.nome.slice(1)}.\n\nO link está no perfil.\n\nPubli: link de afiliado. Imagens ilustrativas feitas com IA.`});
+const padrao=p=>({t0:'isso te irrita',s0:'',t1:'isso te traz paz',s1:'',leg:`${p.irrita}.\n\n${p.paz}, com ${p.nome.charAt(0).toLowerCase()+p.nome.slice(1)}.\n\nO link está no perfil.`});
 function escolhe(id){S.sel=id;S.tx=padrao(acha(id));img=[null,null];$('f0').value=$('f1').value='';campos();fotos(S.sel)}
 const FT=[105],temArte=()=>img[0]&&img[1];
 function fotos(id){const p=acha(id);if(!FT.includes(p.n))return;for(const i of[0,1]){const m=new Image();m.onload=()=>{if(S.sel===p.id&&!img[i]){img[i]=m;artes()}};m.src=`fotos/${p.n}-${i}.jpg`}}
@@ -292,12 +292,15 @@ async function minera(){
 }
 function ideias(){$('ideias').innerHTML=prontos().filter(p=>p.irrita&&p.paz).slice(0,9).map(p=>`<article class="card"><div class="row">${chip(p.loja)}<span class="soft sm">${p.t}°</span></div><div class="par"><p>Isso te irrita<br><span style="font-weight:400">${esc(p.irrita)}</span></p><p>Isso te traz paz<br><span style="font-weight:400">${esc(p.paz)}</span></p></div><p class="sm">${esc(p.nome)}</p><button data-criar="${p.id}">Montar</button></article>`).join('')}
 // resultados
+let vds=[],sinc=null;
 function result(){
   const mes=hoje().slice(0,7),M=res.filter(r=>r.dia.startsWith(mes)),s=k=>M.reduce((a,r)=>a+(+r[k]||0),0),c=s('com'),v=s('vendas');
   $('kp').innerHTML=[['Comissão no mês',R(c)],['Da meta de R$ 20.000',(c/200).toLocaleString('pt-BR',{maximumFractionDigits:1})+'%'],['Vendas',N(v)],['Cliques',N(s('cliques'))]].map(a=>`<div class="g"><b>${a[1]}</b><span class="soft sm">${a[0]}</span></div>`).join('');
+  $('sinc').textContent=sinc?`Mercado Livre lido em ${new Date(sinc.ultima).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})}${sinc.erro?'. Última leitura falhou: '+sinc.erro:''}`:window.__SITE?'As vendas ficam só na sua versão particular, dentro do Claude.':'Aguardando a primeira leitura.';
+  $('vds').innerHTML=[...vds].sort((a,b)=>a.dia<b.dia?1:-1).slice(0,40).map(x=>`<div class="lg"><span>${esc(x.produto)}<br><span class="soft sm">${esc(String(x.dia).split('-').reverse().join('/'))} · ${esc(L[x.loja]||x.loja)}${x.status?' · '+esc(x.status):''} · venda de ${R(x.valor)}</span></span><b style="white-space:nowrap">${R(x.ganho)}</b></div>`).join('')||'<p class="soft">Nenhuma venda registrada até agora. Assim que o Mercado Livre mostrar uma, ela aparece aqui.</p>';
   const D=[...Array(14)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()-13+i);return hoje(d)}),q=(d,l)=>res.filter(r=>r.dia===d&&r.loja===l).reduce((a,r)=>a+(+r.com||0),0),mx=Math.max(...D.map(d=>q(d,'ml')+q(d,'sh')),1);
   $('graf').innerHTML=res.length?`<div class="dias">${D.map(d=>`<div>${Object.keys(L).filter(l=>q(d,l)).map(l=>`<span title="${L[l]}: ${R(q(d,l))}" style="height:${q(d,l)/mx*150}px;background:${C[l]}"></span>`).join('')}${+d.slice(8)}</div>`).join('')}</div><div class="row" style="margin-top:12px">${Object.keys(L).map(chip).join('')}</div>`:'<p class="soft">Ainda não há vendas anotadas. O gráfico aparece com o primeiro lançamento.</p>';
-  $('logs').innerHTML=[...res].sort((a,b)=>b.dia<a.dia?-1:1).slice(0,30).map(r=>`<div class="lg"><span>${r.dia.split('-').reverse().join('/')} · ${L[r.loja]}<br><span class="soft sm">${N(r.vendas||0)} vendas · ${N(r.cliques||0)} cliques</span></span><span class="row"><b>${R(r.com)}</b><button data-dr="${esc(r.id)}">Apagar</button></span></div>`).join('')||'<p class="soft">Nenhum lançamento.</p>';
+  $('logs').innerHTML=res.filter(r=>!r.auto||r.vendas||r.cliques||r.com).sort((a,b)=>b.dia<a.dia?-1:1).slice(0,30).map(r=>`<div class="lg"><span>${r.dia.split('-').reverse().join('/')} · ${L[r.loja]}<br><span class="soft sm">${N(r.vendas||0)} vendas · ${N(r.cliques||0)} cliques</span></span><span class="row"><b>${R(r.com)}</b>${r.auto?'<span class="soft sm">automático</span>':`<button data-dr="${esc(r.id)}">Apagar</button>`}</span></div>`).join('')||'<p class="soft">Nenhum lançamento.</p>';
 }
 function ajustes(){$('aj').innerHTML=Object.keys(L).map(l=>`<div class="card">${chip(l)}<label>Comissão média (%)<input type="number" id="cm-${l}" data-cm="${l}" min="0" max="50" step="0.1" value="${esc(cfg.com[l]||'')}" placeholder="${l==='ml'?'Padrão: 12, eletro 5':'Ver no painel'}"></label><label>Logo<input type="file" id="lg-${l}" data-lg="${l}" accept="image/*"></label></div>`).join('')}
 async function guardaCfg(){if(db)try{await db.doc('config/lojas').set(cfg)}catch{aviso('Não consegui salvar o ajuste.')}}
@@ -327,6 +330,8 @@ function start(d){
   cap('db').then(async d=>{if(!d)return;db=d;try{const c=await d.doc('config/lojas').get();if(c.exists){const x=c.data();cfg={com:{...x.com},logo:{...x.logo}};ajustes();radar()}}catch{}
     d.collection('produtos').onSnapshot(s=>{extra=s.docs.map(x=>x.data()).filter(x=>!BASE.some(b=>b.nome.toLowerCase()===String(x.nome).toLowerCase()));cats();radar();if(S.tab!=='criar')campos()},()=>{});
     d.collection('links').onSnapshot(s=>{LX=Object.fromEntries(s.docs.map(x=>x.data()).filter(x=>LOK.test(x.link||'')).map(x=>[x.k,x.link]));radar();if(S.tab!=='criar')campos()},()=>{});
+    d.collection('vendas').onSnapshot(s=>{vds=s.docs.map(x=>x.data());result()},()=>{});
+    d.collection('sincronia').onSnapshot(s=>{sinc=s.docs.map(x=>x.data()).find(x=>x.id==='ml')||null;result()},()=>{});
     d.collection('resultados').onSnapshot(s=>{res=s.docs.map(x=>x.data());result()},()=>{})});
   window.claude?.hot?.snapshot(()=>S);
 }
