@@ -5,6 +5,8 @@ Painel da Achados My Home: produtos de casa separados por Mercado Livre, Shopee 
 - `index.html` e `app.js`: o painel
 - `logo/`: arquivos da marca
 
-O agente de IA, a mineração, os downloads e os dados salvos funcionam só na versão aberta dentro do Claude. Fora dele, o painel abre, mas sem essas partes.
+Site: https://agstrategic26.github.io/radar-de-achados/
+
+No site, as artes baixam pelo navegador e os resultados ficam salvos só no aparelho em uso. O agente de IA e a mineração funcionam apenas na versão aberta dentro do Claude.
 
 Preços, notas e vendas foram coletados em 22/12/2026 em buscas e rankings públicos. Confira na loja antes de anunciar.
