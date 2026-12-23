@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Radar de Achados</title>
+<meta name="claude:search" content="Painel de garimpo de produtos de casa para afiliados, separado por Mercado Livre, Shopee e Amazon. A pessoa vê a temperatura de cada produto, monta carrossel e vídeo no formato isso aqui te irrita, isso te traz paz, conversa com um agente de IA e anota resultados. Visual de vidro sobre fundo verde-petróleo, estilo aplicativo de celular. Também chamado de minerador de produtos.">
+<style>
+:root{color-scheme:dark;--bg:#0c4a4d;--ink:#fff;--soft:#cfe3e1;--glass:rgba(255,255,255,.13);--glass2:rgba(255,255,255,.2);--line:rgba(255,255,255,.24);--hot:#ff8a4c;--ml:#ffe600;--sh:#ff6a45;--az:#ffffff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;color:var(--ink);font:17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,"Segoe UI",sans-serif;overflow-x:clip;background:var(--bg);padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(60vmax 50vmax at 95% -5%,#2f9c94 0,transparent 70%),radial-gradient(55vmax 50vmax at -10% 45%,#0a6d78 0,transparent 70%),radial-gradient(60vmax 45vmax at 90% 105%,#d9764a 0,transparent 68%),#0c4a4d}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(34px,7vw,50px);line-height:1.05;letter-spacing:-.02em;font-weight:700}h2{font-size:26px;line-height:1.15;letter-spacing:-.01em}h3{font-size:18px;line-height:1.3}
+main{max-width:1240px;margin:auto;padding:calc(24px + env(safe-area-inset-top,0px)) max(16px,3vw) 0}
+.g{background:var(--glass);border:1px solid var(--line);border-radius:28px;padding:20px;-webkit-backdrop-filter:blur(26px) saturate(1.5);backdrop-filter:blur(26px) saturate(1.5);box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+.soft{color:var(--soft)}.sm{font-size:15px}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.stack2{display:grid;gap:16px}
+button,.btn{font-family:inherit;font-weight:600;font-size:16px;line-height:1.2;color:var(--ink);background:var(--glass2);border:1px solid var(--line);border-radius:999px;min-height:44px;padding:10px 18px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button:hover,.btn:hover{background:rgba(255,255,255,.3)}button:disabled{opacity:.5}
+.pri{background:#fff;color:#0c3f42;border-color:#fff}.pri:hover{background:#e6f3f1}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+input,select,textarea{font-family:inherit;font-size:16px;line-height:1.4;color:#fff;background:rgba(0,30,32,.38);border:1px solid var(--line);border-radius:16px;padding:11px 14px;min-height:44px;width:100%}
+option{color:#111}::placeholder{color:#b9d2d0}label{display:grid;gap:6px;font-size:15px;color:var(--soft)}
+a{color:#fff}section[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><main>
+<style>
+header{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px}
+#hero{display:grid;gap:14px;align-content:space-between}
+.temp{font-size:clamp(76px,17vw,132px);line-height:.88;font-weight:700;letter-spacing:-.05em}.temp small{font-size:.32em;letter-spacing:0;color:var(--soft);font-weight:500}
+.bars{display:grid;gap:11px;margin-top:14px}.bars button{display:grid;grid-template-columns:minmax(0,1fr) 40px;gap:4px 10px;background:none;border:0;border-radius:12px;padding:2px;text-align:left;font-weight:500;font-size:15px;min-height:44px;justify-content:stretch}
+.bars b{text-align:right}.bars i{grid-column:1/-1;height:9px;border-radius:9px;background:rgba(255,255,255,.16);display:block}.bars i span{display:block;height:100%;border-radius:9px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;border-radius:9px;padding:4px 9px;line-height:1.2}.chip img{height:20px;width:auto;max-width:70px}
+.ml{background:var(--ml);color:#1d2433}.sh{background:#ee4d2d;color:#fff}.az{background:#fff;color:#141a22}
+.seg{display:flex;gap:6px;overflow-x:auto;padding:6px;border-radius:999px;background:rgba(0,30,32,.32);margin:22px 0 14px;scrollbar-width:none}.seg button{flex:1 0 auto;background:none;border:0}.seg .on{background:#fff;color:#0c3f42}
+.fil{display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px;margin-bottom:18px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}.cols.um{grid-template-columns:minmax(0,1fr)}.cols.um .lst{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.lst{display:grid;gap:12px;margin-top:12px}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:22px;padding:16px;display:grid;gap:10px;align-content:start}
+.card .hd{display:flex;justify-content:space-between;gap:10px}.dg{font-size:30px;font-weight:700;line-height:1;letter-spacing:-.03em;flex:none}
+.pr{font-size:22px;font-weight:700}.pr s{font-size:15px;font-weight:400;color:var(--soft);margin-left:6px}
+.card .row button,.card .row .btn{padding:9px 14px;font-size:15px}
+nav{position:fixed;z-index:9;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;gap:2px;padding:6px;border-radius:30px;width:min(620px,calc(100% - 20px));background:rgba(8,56,59,.72);border:1px solid var(--line);-webkit-backdrop-filter:blur(30px) saturate(1.6);backdrop-filter:blur(30px) saturate(1.6);box-shadow:0 12px 40px rgba(0,25,27,.4)}
+nav button{flex:1;flex-direction:column;gap:3px;background:none;border:0;border-radius:24px;padding:8px 2px;font-size:13px;font-weight:600;min-height:56px}nav .on{background:rgba(255,255,255,.24)}nav svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:900px){.top,.cols{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){.fil{grid-template-columns:1fr 1fr}.fil label:first-child{grid-column:1/-1}}
+</style>
+<header><div><h1>Radar de Achados</h1><p class="soft">Achados My Home · produtos de casa que já vendem</p></div><button id="minerar" class="pri">Minerar agora</button></header>
+<p id="aviso" role="status" class="g sm" hidden style="margin-bottom:16px"></p>
+
+<section id="v-radar">
+<div class="top"><div class="g" id="hero"></div><div class="g"><h2>Os 6 mais quentes</h2><div class="bars" id="bars"></div></div></div>
+<div class="seg" id="lojas" role="group" aria-label="Loja"></div>
+<div class="fil"><label>Buscar<input id="busca" placeholder="Ex.: geladeira"></label><label>Tipo<select id="cat"></select></label><label>Ordem<select id="ord"><option value="t">Temperatura</option><option value="p">Menor preço</option><option value="n">Nota</option></select></label></div>
+<div class="cols" id="cols"></div>
+<details class="g" style="margin-top:20px"><summary><b>Como a temperatura é calculada</b></summary><p class="sm" style="margin-top:10px">Prova de venda vale 45 pontos, comparada só com produtos da mesma loja. Nota vale 20. Preço de impulso, entre R$ 15 e R$ 80, vale 15. Facilidade de mostrar o problema e a solução em duas fotos vale 20, e essa parte é avaliação editorial. Preços, notas e vendas foram coletados em 22/12/2026 em buscas e rankings públicos e podem ter mudado: abra a loja antes de anunciar.</p></details>
+</section>
+
+<section id="v-criar" hidden>
+<style>
+.ed{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+.pv{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.pv canvas{scroll-snap-align:center;flex:0 0 min(78%,330px);width:min(78%,330px);border-radius:20px;background:#fff}
+#vid{width:min(100%,300px);display:block;margin:0 auto;border-radius:26px;background:#fff}
+.sty button{flex:1}.sty .on{background:#fff;color:#0c3f42}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:860px){.ed{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="stack2"><h2>Montador de arte e vídeo</h2>
+<label>Produto<select id="prod"></select></label>
+<div class="ed"><div class="g stack2"><div class="pv" id="pv"><canvas id="c0" width="1080" height="1350" aria-label="Arte 1: o problema"></canvas><canvas id="c1" width="1080" height="1350" aria-label="Arte 2: a solução"></canvas><canvas id="c2" width="1080" height="1350" aria-label="Arte 3: chamada para o link"></canvas></div><button id="baixar" class="pri">Baixar as 3 artes</button></div>
+<div class="g stack2">
+<div class="row sty" id="sty" role="group" aria-label="Posição da frase"></div>
+<div class="two"><label>Foto do problema<input type="file" id="f0" accept="image/*"></label><label>Foto do produto<input type="file" id="f1" accept="image/*"></label></div>
+<label>Texto do problema<input id="t0" maxlength="60"></label><label>Linha menor (opcional)<input id="s0" maxlength="70"></label>
+<label>Texto da solução<input id="t1" maxlength="60"></label><label>Linha menor (opcional)<input id="s1" maxlength="70"></label>
+<label style="display:flex;align-items:center;gap:10px"><input type="checkbox" id="ia" checked style="width:22px;min-height:22px;height:22px"> Avisar que há imagem feita com IA</label>
+<div class="row"><button id="sug">Sugerir textos com IA</button><button id="pfoto">Copiar pedido da foto</button></div></div></div>
+<div class="ed"><div class="g stack2"><canvas id="vid" width="1080" height="1920" aria-label="Prévia do vídeo"></canvas></div>
+<div class="g stack2"><h2>Vídeo de 9 segundos</h2><p class="soft">Usa as mesmas fotos e textos: problema, virada e chamada para o link. Sai na vertical e sem som, para você colocar um áudio em alta no TikTok.</p><div class="row"><button id="play">Ver prévia</button><button id="grava" class="pri">Gerar vídeo</button></div><p id="vst" class="sm" role="status"></p>
+<h3>Legenda</h3><textarea id="leg" rows="5"></textarea><button id="cpleg">Copiar legenda</button></div></div></div>
+</section>
+
+<section id="v-linha" hidden>
+<style>
+.sem{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.par{display:grid;grid-template-columns:1fr 1fr;border-radius:18px;overflow:hidden;font-weight:600;font-size:15px;line-height:1.3}.par p{padding:16px 13px;min-height:104px}.par p:first-child{background:#e85c33}.par p:last-child{background:#f3efe4;color:#143c3e}
+</style>
+<div class="stack2"><h2>Linha editorial</h2><p class="soft">Minimalista e com o produto no centro: foto cheia, uma frase branca, nenhum enfeite. As ideias abaixo saem dos produtos mais quentes.</p>
+<div class="sem" id="ideias"></div>
+<div class="ed"><div class="g stack2"><h2>Formatos fixos</h2><p><b>Isso aqui te irrita, isso te traz paz.</b> Duas fotos, com a frase branca escrita na própria imagem. É o formato principal.</p><p><b>Achado do dia.</b> Vídeo de 9 segundos com um produto.</p><p><b>3 lojas, 1 problema.</b> O mesmo tipo de produto no Mercado Livre, na Shopee e na Amazon.</p><p><b>Vale a pena?</b> Ponto forte e ponto fraco, tirados das avaliações da loja.</p></div>
+<div class="g stack2"><h2>Rotina para o Muse</h2><p class="soft">Conecte o Instagram no aplicativo Muse, da Meta, e cole este pedido. Este painel não controla o Muse.</p><textarea id="muse" rows="9">Todos os dias, na minha conta de achados para casa:
+1. Mostre 10 publicações recentes e públicas sobre organização da casa em que faça sentido eu comentar.
+2. Escreva um comentário curto, útil e diferente para cada uma, sem link e sem propaganda.
+3. Sugira respostas para os comentários e mensagens que recebi.
+4. Diga qual post trouxe mais seguidores e por quê.
+Me peça aprovação antes de publicar, comentar ou enviar qualquer coisa. Não siga pessoas em massa nem mande mensagem para quem não falou comigo.</textarea><button id="cpmuse">Copiar pedido</button></div></div></div>
+</section>
+
+<section id="v-agente" hidden>
+<style>
+#chat{display:grid;gap:12px;align-content:start;min-height:300px}.msg{padding:13px 17px;border-radius:22px;max-width:86%;white-space:pre-wrap;overflow-wrap:anywhere}.msg.u{justify-self:end;background:#fff;color:#0c3f42;border-bottom-right-radius:7px}.msg.a{background:var(--glass2);border-bottom-left-radius:7px}
+#fchat{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;margin-top:16px}
+</style>
+<div class="stack2"><h2>Agente de achados</h2><div class="g"><div id="chat" aria-live="polite"></div><div class="row" id="atalhos" style="margin-top:16px"></div><form id="fchat"><input id="q" placeholder="Pergunte sobre produto, texto ou vídeo" aria-label="Mensagem" autocomplete="off"><button class="pri">Enviar</button></form></div></div>
+</section>
+
+<section id="v-result" hidden>
+<style>
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.kp b{display:block;font-size:34px;line-height:1.1;letter-spacing:-.03em}
+.dias{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:5px;height:190px;align-items:end}.dias div{display:flex;flex-direction:column;justify-content:end;height:100%;text-align:center;font-size:13px;color:var(--soft)}.dias span{display:block}.dias span:first-child{border-radius:7px 7px 0 0}
+.fr{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;align-items:end}.lg{display:flex;justify-content:space-between;gap:12px;align-items:center;border-top:1px solid var(--line);padding:10px 0}
+</style>
+<div class="stack2"><h2>Resultados</h2><div class="kp" id="kp"></div>
+<div class="g"><h3 style="margin-bottom:14px">Comissão por dia, últimos 14 dias</h3><div id="graf"></div></div>
+<form class="g stack2" id="fres"><h3>Anotar resultado do dia</h3><div class="fr"><label>Dia<input type="date" id="rd" required></label><label>Loja<select id="rl"><option value="ml">Mercado Livre</option><option value="sh">Shopee</option><option value="az">Amazon</option></select></label><label>Cliques<input type="number" id="rc" min="0" inputmode="numeric"></label><label>Vendas<input type="number" id="rv" min="0" inputmode="numeric"></label><label>Comissão (R$)<input type="number" id="rr" min="0" step="0.01" inputmode="decimal" required></label><button class="pri">Salvar</button></div></form>
+<div class="g"><h3>Lançamentos</h3><div id="logs"></div></div>
+<div class="g stack2"><h3>Ajustes das lojas</h3><p class="soft sm">Confira a comissão no painel de cada programa e preencha. Você também pode subir a logo de cada loja para aparecer nos produtos.</p><div id="aj" class="sem"></div></div></div>
+</section>
+</main>
+<nav id="nav" aria-label="Seções"></nav>
+<script src="app.js"></script>
+</body></html>
