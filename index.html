@@ -4,7 +4,7 @@
 <meta name="robots" content="noindex">
 <title>Radar de Achados</title>
 <meta name="claude:search" content="Painel de garimpo de produtos de casa para afiliados, separado por Mercado Livre e Shopee. A pessoa vê a temperatura de cada produto, monta carrossel e vídeo no formato isso aqui te irrita, isso te traz paz, conversa com um agente de IA e anota resultados. Visual de vidro sobre fundo verde-petróleo, estilo aplicativo de celular. Também chamado de minerador de produtos.">
-<style>
+<style>[hidden]{display:none!important}
 :root{color-scheme:dark;--bg:#0c4a4d;--ink:#fff;--soft:#cfe3e1;--glass:rgba(255,255,255,.13);--glass2:rgba(255,255,255,.2);--line:rgba(255,255,255,.24);--hot:#ff8a4c;--ml:#ffe600;--sh:#ff6a45;--az:#ffffff}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px}
@@ -71,11 +71,11 @@ nav button{flex:1;flex-direction:column;gap:3px;background:none;border:0;border-
 <div class="ed"><div class="g stack2"><div class="pv" id="pv"><canvas id="c0" width="1080" height="1350" aria-label="Arte 1: o problema"></canvas><canvas id="c1" width="1080" height="1350" aria-label="Arte 2: a solução"></canvas><canvas id="c2" width="1080" height="1350" aria-label="Arte 3: chamada para o link"></canvas></div><button id="baixar" class="pri">Baixar as 3 artes</button></div>
 <div class="g stack2">
 <div class="row sty" id="sty" role="group" aria-label="Posição da frase"></div>
-<div class="two"><label>Foto do problema<input type="file" id="f0" accept="image/*"></label><label>Foto do produto<input type="file" id="f1" accept="image/*"></label></div>
+<div class="stack2" style="gap:10px"><h3>Agente de fotos</h3><p class="soft sm" id="fst" role="status"></p><button id="gerar" class="pri">Gerar fotos com IA</button></div>
 <label>Texto do problema<input id="t0" maxlength="60"></label><label>Linha menor (opcional)<input id="s0" maxlength="70"></label>
 <label>Texto da solução<input id="t1" maxlength="60"></label><label>Linha menor (opcional)<input id="s1" maxlength="70"></label>
 <label style="display:flex;align-items:center;gap:10px"><input type="checkbox" id="ia" checked style="width:22px;min-height:22px;height:22px"> Avisar que há imagem feita com IA</label>
-<div class="row"><button id="sug">Sugerir textos com IA</button><button id="pfoto">Copiar pedido da foto</button></div></div></div>
+<div class="row"><button id="sug">Sugerir textos com IA</button></div></div></div>
 <div class="ed"><div class="g stack2"><canvas id="vid" width="1080" height="1920" aria-label="Prévia do vídeo"></canvas></div>
 <div class="g stack2"><h2>Vídeo de 9 segundos</h2><p class="soft">Usa as mesmas fotos e textos: problema, virada e chamada para o link. Sai na vertical e sem som, para você colocar um áudio em alta no TikTok.</p><div class="row"><button id="play">Ver prévia</button><button id="grava" class="pri">Gerar vídeo</button></div><p id="vst" class="sm" role="status"></p>
 <h3>Legenda</h3><textarea id="leg" rows="5"></textarea><button id="cpleg">Copiar legenda</button></div></div></div>
@@ -120,5 +120,5 @@ Me peça aprovação antes de publicar, comentar ou enviar qualquer coisa. Não 
 </section>
 </main>
 <nav id="nav" aria-label="Seções"></nav>
-<script>window.__SITE=1</script><script src="minerados.js"></script><script src="web.js"></script><script src="app.js?v=6"></script>
+<script>window.__SITE=1</script><script src="minerados.js"></script><script src="web.js"></script><script src="fotos.js?v=1"></script><script src="app.js?v=7"></script>
 </body></html>

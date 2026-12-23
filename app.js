@@ -240,16 +240,18 @@ function slide(x,W,H,i,z=1){
   const p=acha(S.sel),t=S.tx,alto=H>1500;x.clearRect(0,0,W,H);
   if(i===2){const m=H/2;x.fillStyle='#0a0a0a';x.fillRect(0,0,W,H);logo(x,W/2,m-110,W*.58);txt(x,p.nome,W/2,m+210,W-240,50,'#fff',500,'center');return}
   const a=t['t'+i],b=t['s'+i],im=img[i];
-  if(im)cobre(x,im,0,0,W,H,z);else{x.fillStyle=i?'#8b9a94':'#8f7f76';x.fillRect(0,0,W,H);txt(x,i?'foto do produto em preparo':'foto do problema em preparo',W/2,alto?H-560:(S.est==='base'?120:H-150),W-160,34,'rgba(255,255,255,.75)',400,'center')}
+  if(im)cobre(x,im,0,0,W,H,z);else{x.fillStyle=i?'#8b9a94':'#8f7f76';x.fillRect(0,0,W,H);txt(x,i?'foto do produto na fila da IA':'foto do problema na fila da IA',W/2,alto?H-560:(S.est==='base'?120:H-150),W-160,34,'rgba(255,255,255,.75)',400,'center')}
   const s=78,h1=alt(x,a,W-180,s,500),h=h1+(b?alt(x,b,W-240,42,400)+20:0),y=S.est==='topo'?(alto?300:120):S.est==='base'?H-h-(alto?460:130):(H-h)/2;
   if(im){x.fillStyle='rgba(0,0,0,.2)';x.fillRect(0,0,W,H)}x.shadowColor='rgba(0,0,0,.45)';x.shadowBlur=26;
   txt(x,a,W/2,y,W-180,s,'#fff',500,'center');if(b)txt(x,b,W/2,y+h1+20,W-240,42,'#fff',400,'center');x.shadowBlur=0;x.shadowColor='transparent'
 }
+let ped={};
+function estado(p){const ok=FT.has(p.n),q=ped['p'+p.n];$('fst').textContent=ok?'Fotos prontas, geradas pelo agente de IA.':q?'Pedido recebido. O agente de IA está gerando as fotos deste produto, e elas entram aqui sozinhas.':'Este produto está na fila do agente de IA. Peça para passar na frente.';$('gerar').hidden=ok||!!q;$('baixar').disabled=$('grava').disabled=!ok}
 const padrao=p=>({t0:'isso te irrita',s0:'',t1:'isso te traz paz',s1:'',leg:`${p.irrita}.\n\n${p.paz}, com ${p.nome.charAt(0).toLowerCase()+p.nome.slice(1)}.\n\nO link está no perfil.`});
-function escolhe(id){S.sel=id;S.tx=padrao(acha(id));img=[null,null];$('f0').value=$('f1').value='';campos();fotos(S.sel)}
-const FT=[105],temArte=()=>img[0]&&img[1];
-function fotos(id){const p=acha(id);if(!FT.includes(p.n))return;for(const i of[0,1]){const m=new Image();m.onload=()=>{if(S.sel===p.id&&!img[i]){img[i]=m;artes()}};m.src=`fotos/${p.n}-${i}.jpg`}}
-function campos(){for(const k of['t0','s0','t1','s1','leg'])$(k).value=S.tx[k];$('prod').innerHTML=prontos().map(p=>`<option value="${p.id}">${p.t}° · ${L[p.loja]} · ${esc(p.nome)}</option>`).join('');S.sel=acha(S.sel).id;$('prod').value=S.sel;$('mlk').value=meu(acha(S.sel));$('sty').innerHTML=Object.entries(EST).map(([k,v])=>`<button data-est="${k}" class="${S.est===k?'on':''}" aria-pressed="${S.est===k}">${v}</button>`).join('');artes()}
+function escolhe(id){S.sel=id;S.tx=padrao(acha(id));img=[null,null];campos();fotos(S.sel)}
+const FT=new Set(window.FOTOS||[]),temArte=()=>img[0]&&img[1];
+function fotos(id){const p=acha(id);estado(p);if(!FT.has(p.n))return;for(const i of[0,1]){const m=new Image();m.onload=()=>{if(S.sel===p.id&&!img[i]){img[i]=m;artes()}};m.src=`fotos/${p.n}-${i}.jpg`}}
+function campos(){for(const k of['t0','s0','t1','s1','leg'])$(k).value=S.tx[k];$('prod').innerHTML=prontos().sort((a,b)=>FT.has(b.n)-FT.has(a.n)).map(p=>`<option value="${p.id}">${FT.has(p.n)?'Pronto · ':'Na fila · '}${p.t}° · ${L[p.loja]} · ${esc(p.nome)}</option>`).join('');S.sel=acha(S.sel).id;$('prod').value=S.sel;$('mlk').value=meu(acha(S.sel));$('sty').innerHTML=Object.entries(EST).map(([k,v])=>`<button data-est="${k}" class="${S.est===k?'on':''}" aria-pressed="${S.est===k}">${v}</button>`).join('');artes()}
 function artes(){for(const i of[0,1,2])slide($('c'+i).getContext('2d'),1080,1350,i);quadro(1)}
 const DUR=9;let anim=0;
 function quadro(t){const x=$('vid').getContext('2d'),W=1080,H=1920;const A=3.2,B=6.8,D=.35;
@@ -308,7 +310,7 @@ const leImg=f=>new Promise((o,e)=>{const i=new Image(),u=URL.createObjectURL(f);
 const copia=async(t,b)=>{const a=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copiado'}catch{b.textContent='Selecione e copie'}setTimeout(()=>b.textContent=a,1600)};
 function ir(t){S.tab=t;for(const k in ICO)$('v-'+k).hidden=k!==t;$('nav').innerHTML=Object.entries(ICO).map(([k,[n,i]])=>`<button data-tab="${k}" class="${k===t?'on':''}" ${k===t?'aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true">${i}</svg>${n}</button>`).join('');if(t==='linha')ideias();if(t==='result')result();if(t==='criar')artes()}
 function start(d){
-  if(d?.tab)S={...S,...d};S.tx||=padrao(acha(S.sel));cats();radar();campos();chat();ajustes();$('rd').value=hoje();
+  if(d?.tab)S={...S,...d};S.tx||=padrao(acha(S.sel));cats();radar();campos();fotos(S.sel);chat();ajustes();$('rd').value=hoje();
   $('atalhos').innerHTML=['Quais 5 produtos eu anuncio hoje?','Monte 7 dias de conteúdo','Escreva 5 ganchos para produtos da Shopee'].map(q=>`<button data-perg="${q}">${q}</button>`).join('');ir(S.tab);
   document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const a=b.dataset;
     if(a.tab){ir(a.tab);scrollTo(0,0)}if(a.loja){S.loja=a.loja;S.lim=12;radar()}if(a.copia)copia(a.copia,b);if(a.mais){S.lim+=24;radar()}if(a.criar){escolhe(a.criar);ir('criar');scrollTo(0,0)}if(a.perg)pergunta(a.perg);if(a.est){S.est=a.est;campos()}
@@ -319,17 +321,17 @@ function start(d){
   document.addEventListener('submit',async e=>{const k=e.target.dataset?.lk;if(!k)return;e.preventDefault();const l=e.target.querySelector('input').value.trim();if(!LOK.test(l)){aviso('Esse não parece um link de comissão. No Mercado Livre ele começa com https://meli.la/ e na Shopee com https://s.shopee.com.br/');scrollTo({top:0,behavior:'smooth'});return}LX[k]=l;radar();campos();ideias();aviso('Link salvo. O produto já pode virar arte.');try{if(!db)throw 0;await db.collection('links').doc(k).set({k,link:l})}catch{aviso('O link vale só até fechar a página: não consegui salvar.')}});
   for(const k of['t0','s0','t1','s1','leg'])$(k).addEventListener('input',()=>{S.tx[k]=$(k).value;if(k!=='leg')artes()});
   $('ia').onchange=artes;$('prod').onchange=e=>escolhe(e.target.value);
-  for(const i of[0,1])$('f'+i).onchange=async e=>{const f=e.target.files[0];if(!f)return;try{img[i]=await leImg(f);artes()}catch{aviso('Não consegui abrir essa foto. Use JPG ou PNG.')}};
+  $('gerar').onclick=async()=>{const p=acha(S.sel),k='p'+p.n;ped[k]={id:k,n:p.n,nome:p.nome,irrita:p.irrita,paz:p.paz,link:meu(p),dia:hoje(),feito:false};estado(p);try{if(!db)throw 0;await db.collection('pedidos').doc(k).set(ped[k])}catch{delete ped[k];estado(p);aviso('Não consegui mandar o pedido para o agente. Tente de novo.')}};
   $('sug').onclick=sugere;$('minerar').onclick=minera;$('play').onclick=()=>toca();$('grava').onclick=grava;
-  $('pfoto').onclick=e=>{const p=acha(S.sel);copia(`Duas fotos verticais 4:5, realistas, luz natural de janela, casa brasileira simples, sem pessoas e sem texto.\nFoto 1, o problema: ${p.irrita}.\nFoto 2, a solução, no mesmo lugar e no mesmo ângulo: ${p.paz}. Use a foto do anúncio que vou anexar como referência fiel do produto (${p.nome}), sem mudar cor, tamanho ou formato.`,e.target)};
   $('cpleg').onclick=e=>copia($('leg').value,e.target);$('cpmuse').onclick=e=>copia($('muse').value,e.target);
-  $('baixar').onclick=async()=>{if(!temArte()){aviso('Falta a foto do problema ou a do produto. Sem elas a arte sairia vazia.');scrollTo({top:0,behavior:'smooth'});return}const b=$('baixar');b.disabled=true;try{for(const i of[0,1,2]){const x=await new Promise(r=>$('c'+i).toBlob(r,'image/png'));await salva(`${nomeArq()}-${i+1}.png`,x)}}catch{aviso('As artes não foram salvas. Tente de novo ou abra no computador.')}b.disabled=false};
+  $('baixar').onclick=async()=>{if(!temArte()){aviso('O agente de IA ainda está gerando as fotos deste produto.');scrollTo({top:0,behavior:'smooth'});return}const b=$('baixar');b.disabled=true;try{for(const i of[0,1,2]){const x=await new Promise(r=>$('c'+i).toBlob(r,'image/png'));await salva(`${nomeArq()}-${i+1}.png`,x)}}catch{aviso('As artes não foram salvas. Tente de novo ou abra no computador.')}b.disabled=false};
   $('fchat').onsubmit=e=>{e.preventDefault();const q=$('q').value;if(ocupado)return;$('q').value='';pergunta(q)};
   $('fres').onsubmit=async e=>{e.preventDefault();const r={id:'r'+Date.now(),dia:$('rd').value,loja:$('rl').value,cliques:+$('rc').value||0,vendas:+$('rv').value||0,com:+$('rr').value||0};res.push(r);result();for(const i of['rc','rv','rr'])$(i).value='';try{if(!db)throw 0;await db.collection('resultados').doc(r.id).set(r)}catch{aviso('Sem conexão com a sua conta: esse lançamento não ficou salvo.')}};
   $('aj').addEventListener('change',async e=>{const a=e.target.dataset;if(a.cm){cfg.com[a.cm]=+e.target.value||null;radar();guardaCfg()}if(a.lg&&e.target.files[0]){try{const i=await leImg(e.target.files[0]),k=Math.min(1,56/i.height,180/i.width),c=Object.assign(document.createElement('canvas'),{width:Math.max(1,i.width*k|0),height:Math.max(1,i.height*k|0)});c.getContext('2d').drawImage(i,0,0,c.width,c.height);cfg.logo[a.lg]=c.toDataURL('image/png');ajustes();radar();guardaCfg()}catch{aviso('Não consegui abrir essa logo.')}}});
   cap('db').then(async d=>{if(!d)return;db=d;try{const c=await d.doc('config/lojas').get();if(c.exists){const x=c.data();cfg={com:{...x.com},logo:{...x.logo}};ajustes();radar()}}catch{}
     d.collection('produtos').onSnapshot(s=>{extra=s.docs.map(x=>x.data()).filter(x=>!BASE.some(b=>b.nome.toLowerCase()===String(x.nome).toLowerCase()));cats();radar();if(S.tab!=='criar')campos()},()=>{});
     d.collection('links').onSnapshot(s=>{LX=Object.fromEntries(s.docs.map(x=>x.data()).filter(x=>LOK.test(x.link||'')).map(x=>[x.k,x.link]));radar();if(S.tab!=='criar')campos()},()=>{});
+    d.collection('pedidos').onSnapshot(s=>{ped=Object.fromEntries(s.docs.map(x=>x.data()).filter(x=>!x.feito).map(x=>[x.id,x]));estado(acha(S.sel))},()=>{});
     d.collection('vendas').onSnapshot(s=>{vds=s.docs.map(x=>x.data());result()},()=>{});
     d.collection('sincronia').onSnapshot(s=>{sinc=s.docs.map(x=>x.data()).find(x=>x.id==='ml')||null;result()},()=>{});
     d.collection('resultados').onSnapshot(s=>{res=s.docs.map(x=>x.data());result()},()=>{})});

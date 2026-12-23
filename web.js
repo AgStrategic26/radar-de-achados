@@ -9,6 +9,6 @@ const db={doc:p=>doc(...p.split('/')),collection:c=>({doc:i=>doc(c,i),onSnapshot
 const downloads={save:async({filename,data})=>{const a=document.createElement('a'),u=URL.createObjectURL(data instanceof Blob?data:new Blob([data]));a.href=u;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000)}};
 window.claude={use:async n=>n==='db'?db:n==='downloads'?downloads:null};
 const ia=e=>{e.preventDefault();e.stopImmediatePropagation();const v=document.getElementById('aviso');v.hidden=false;v.innerHTML='Essa parte usa a IA do Claude e só funciona na versão de lá. <a style="color:#fff;font-weight:700" target="_blank" rel="noopener" href="'+LINK+'">Abrir no Claude</a>';scrollTo({top:0,behavior:'smooth'})};
-document.addEventListener('click',e=>{if(e.target.closest?.('#minerar,#sug,[data-perg]'))ia(e)},true);
+document.addEventListener('click',e=>{if(e.target.closest?.('#minerar,#sug,#gerar,[data-perg]'))ia(e)},true);
 document.addEventListener('submit',e=>{if(e.target.id==='fchat')ia(e)},true);
 })();
